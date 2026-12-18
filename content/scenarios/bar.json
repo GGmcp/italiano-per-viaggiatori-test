@@ -1,0 +1,730 @@
+{
+  "$schema": "../schema.json",
+  "id": "bar",
+  "order": 1,
+  "level": "A1",
+  "icon": "☕",
+  "title": {
+    "en": "At the bar",
+    "de": "In der Bar"
+  },
+  "phrases": [
+    {
+      "id": "bar-buongiorno",
+      "italian": "Buongiorno!",
+      "translation": {
+        "en": "Good morning!",
+        "de": "Guten Morgen!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-buonasera",
+      "italian": "Buonasera!",
+      "translation": {
+        "en": "Good evening!",
+        "de": "Guten Abend!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-arrivederci",
+      "italian": "Arrivederci!",
+      "translation": {
+        "en": "Goodbye!",
+        "de": "Auf Wiedersehen!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-prego-mi-dica",
+      "italian": "Prego, mi dica.",
+      "translation": {
+        "en": "Yes, what can I get you?",
+        "de": "Ja, bitte? Was darf es sein?"
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-al-banco-o-al-tavolo",
+      "italian": "Al banco o al tavolo?",
+      "translation": {
+        "en": "At the counter or at a table?",
+        "de": "An der Theke oder am Tisch?"
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-al-banco-grazie",
+      "italian": "Al banco, grazie.",
+      "translation": {
+        "en": "At the counter, thanks.",
+        "de": "An der Theke, danke."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-un-caffe-per-favore",
+      "italian": "Un caffè, per favore.",
+      "translation": {
+        "en": "An espresso, please.",
+        "de": "Einen Espresso, bitte."
+      },
+      "tags": [
+        "ordering",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-un-caffe-macchiato-per-favore",
+      "italian": "Un caffè macchiato, per favore.",
+      "translation": {
+        "en": "An espresso with a dash of milk, please.",
+        "de": "Einen Espresso mit einem Schuss Milch, bitte."
+      },
+      "tags": [
+        "ordering",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-un-cappuccino-e-un-cornetto-per-favore",
+      "italian": "Un cappuccino e un cornetto, per favore.",
+      "translation": {
+        "en": "A cappuccino and a croissant, please.",
+        "de": "Einen Cappuccino und ein Croissant, bitte."
+      },
+      "tags": [
+        "ordering",
+        "drinks",
+        "food"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-un-bicchiere-d-acqua-per-favore",
+      "italian": "Un bicchiere d'acqua, per favore.",
+      "translation": {
+        "en": "A glass of water, please.",
+        "de": "Ein Glas Wasser, bitte."
+      },
+      "tags": [
+        "ordering",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-naturale-o-frizzante",
+      "italian": "Naturale o frizzante?",
+      "translation": {
+        "en": "Still or sparkling?",
+        "de": "Still oder mit Kohlensäure?"
+      },
+      "tags": [
+        "staff",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-naturale-grazie",
+      "italian": "Naturale, grazie.",
+      "translation": {
+        "en": "Still, thanks.",
+        "de": "Still, danke."
+      },
+      "tags": [
+        "ordering",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-avete-il-latte-senza-lattosio",
+      "italian": "Avete il latte senza lattosio?",
+      "translation": {
+        "en": "Do you have lactose-free milk?",
+        "de": "Haben Sie laktosefreie Milch?"
+      },
+      "tags": [
+        "questions",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-altro",
+      "italian": "Altro?",
+      "translation": {
+        "en": "Anything else?",
+        "de": "Sonst noch etwas?"
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-no-basta-cosi-grazie",
+      "italian": "No, basta così, grazie.",
+      "translation": {
+        "en": "No, that's all, thanks.",
+        "de": "Nein, das ist alles, danke."
+      },
+      "tags": [
+        "ordering"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-quant-e",
+      "italian": "Quant'è?",
+      "translation": {
+        "en": "How much is it?",
+        "de": "Was macht das?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-sono-due-euro-e-cinquanta",
+      "italian": "Sono due euro e cinquanta.",
+      "translation": {
+        "en": "That's two euros fifty.",
+        "de": "Das macht zwei Euro fünfzig."
+      },
+      "tags": [
+        "staff",
+        "paying",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-posso-pagare-con-la-carta",
+      "italian": "Posso pagare con la carta?",
+      "translation": {
+        "en": "Can I pay by card?",
+        "de": "Kann ich mit Karte zahlen?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-certo",
+      "italian": "Certo.",
+      "translation": {
+        "en": "Of course.",
+        "de": "Natürlich."
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-si-paga-prima-alla-cassa",
+      "italian": "Si paga prima alla cassa.",
+      "translation": {
+        "en": "You pay at the till first.",
+        "de": "Man zahlt zuerst an der Kasse."
+      },
+      "tags": [
+        "staff",
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-ecco-lo-scontrino",
+      "italian": "Ecco lo scontrino.",
+      "translation": {
+        "en": "Here's your receipt.",
+        "de": "Hier ist Ihr Kassenbon."
+      },
+      "tags": [
+        "staff",
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-il-conto-per-favore",
+      "italian": "Il conto, per favore.",
+      "translation": {
+        "en": "The bill, please.",
+        "de": "Die Rechnung, bitte."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-scusi-dov-e-il-bagno",
+      "italian": "Scusi, dov'è il bagno?",
+      "translation": {
+        "en": "Excuse me, where is the toilet?",
+        "de": "Entschuldigung, wo ist die Toilette?"
+      },
+      "tags": [
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-in-fondo-a-destra",
+      "italian": "In fondo a destra.",
+      "translation": {
+        "en": "At the back, on the right.",
+        "de": "Hinten rechts."
+      },
+      "tags": [
+        "staff",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-grazie",
+      "italian": "Grazie.",
+      "translation": {
+        "en": "Thank you.",
+        "de": "Danke."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-grazie-mille",
+      "italian": "Grazie mille!",
+      "translation": {
+        "en": "Thanks a lot!",
+        "de": "Vielen Dank!"
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "bar-prego",
+      "italian": "Prego.",
+      "translation": {
+        "en": "You're welcome.",
+        "de": "Bitte schön."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-buongiorno"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-prego-mi-dica"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-un-cappuccino-e-un-cornetto-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-altro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-un-bicchiere-d-acqua-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-naturale-o-frizzante"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-naturale-grazie"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-altro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-no-basta-cosi-grazie"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-quant-e"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-sono-due-euro-e-cinquanta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-posso-pagare-con-la-carta"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-certo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-grazie-mille"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-prego"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-un-caffe-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-si-paga-prima-alla-cassa"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-grazie"
+        },
+        {
+          "speaker": {
+            "en": "Cashier",
+            "de": "Kassierer"
+          },
+          "isLearner": false,
+          "phraseId": "bar-prego-mi-dica"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-un-caffe-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Cashier",
+            "de": "Kassierer"
+          },
+          "isLearner": false,
+          "phraseId": "bar-altro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-no-basta-cosi-grazie"
+        },
+        {
+          "speaker": {
+            "en": "Cashier",
+            "de": "Kassierer"
+          },
+          "isLearner": false,
+          "phraseId": "bar-ecco-lo-scontrino"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-buonasera"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "bar-prego-mi-dica"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-un-caffe-macchiato-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-avete-il-latte-senza-lattosio"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "bar-certo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-il-conto-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "bar-sono-due-euro-e-cinquanta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-posso-pagare-con-la-carta"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "bar-certo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-grazie-mille"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "bar-arrivederci"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-arrivederci"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-buongiorno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-buongiorno"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-al-banco-o-al-tavolo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-al-banco-grazie"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-prego-mi-dica"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-un-caffe-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-scusi-dov-e-il-bagno"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "bar-in-fondo-a-destra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "bar-grazie"
+        }
+      ]
+    }
+  ]
+}

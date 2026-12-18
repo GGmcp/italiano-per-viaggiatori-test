@@ -1,0 +1,814 @@
+{
+  "$schema": "../schema.json",
+  "id": "train",
+  "order": 3,
+  "level": "A1",
+  "icon": "🚆",
+  "title": {
+    "en": "At the station",
+    "de": "Am Bahnhof"
+  },
+  "phrases": [
+    {
+      "id": "train-buongiorno",
+      "italian": "Buongiorno!",
+      "translation": {
+        "en": "Good morning!",
+        "de": "Guten Morgen!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-un-biglietto-per-firenze-per-favore",
+      "italian": "Un biglietto per Firenze, per favore.",
+      "translation": {
+        "en": "A ticket to Florence, please.",
+        "de": "Eine Fahrkarte nach Florenz, bitte."
+      },
+      "tags": [
+        "tickets"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-solo-andata-o-andata-e-ritorno",
+      "italian": "Solo andata o andata e ritorno?",
+      "translation": {
+        "en": "One-way or return?",
+        "de": "Einfach oder hin und zurück?"
+      },
+      "tags": [
+        "staff",
+        "tickets"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-andata-e-ritorno-per-favore",
+      "italian": "Andata e ritorno, per favore.",
+      "translation": {
+        "en": "Return, please.",
+        "de": "Hin und zurück, bitte."
+      },
+      "tags": [
+        "tickets"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-prima-o-seconda-classe",
+      "italian": "Prima o seconda classe?",
+      "translation": {
+        "en": "First or second class?",
+        "de": "Erste oder zweite Klasse?"
+      },
+      "tags": [
+        "staff",
+        "tickets"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-seconda-classe",
+      "italian": "Seconda classe.",
+      "translation": {
+        "en": "Second class.",
+        "de": "Zweite Klasse."
+      },
+      "tags": [
+        "tickets"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-quanto-costa",
+      "italian": "Quanto costa?",
+      "translation": {
+        "en": "How much is it?",
+        "de": "Was kostet das?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-sono-trentadue-euro",
+      "italian": "Sono trentadue euro.",
+      "translation": {
+        "en": "That's thirty-two euros.",
+        "de": "Das macht zweiunddreißig Euro."
+      },
+      "tags": [
+        "staff",
+        "paying",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-grazie",
+      "italian": "Grazie.",
+      "translation": {
+        "en": "Thank you.",
+        "de": "Danke."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-devo-convalidare-il-biglietto",
+      "italian": "Devo convalidare il biglietto?",
+      "translation": {
+        "en": "Do I have to validate the ticket?",
+        "de": "Muss ich die Fahrkarte entwerten?"
+      },
+      "tags": [
+        "validation",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-si-prima-di-salire-sul-treno",
+      "italian": "Sì, prima di salire sul treno.",
+      "translation": {
+        "en": "Yes, before you get on the train.",
+        "de": "Ja, bevor Sie in den Zug einsteigen."
+      },
+      "tags": [
+        "staff",
+        "validation"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-dov-e-la-macchinetta-per-convalidare",
+      "italian": "Dov'è la macchinetta per convalidare?",
+      "translation": {
+        "en": "Where is the machine to validate it?",
+        "de": "Wo ist der Entwerter?"
+      },
+      "tags": [
+        "validation",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-e-li-all-inizio-del-binario",
+      "italian": "È lì, all'inizio del binario.",
+      "translation": {
+        "en": "It's over there, at the start of the platform.",
+        "de": "Er ist dort, am Anfang des Gleises."
+      },
+      "tags": [
+        "staff",
+        "validation",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-a-che-ora-parte-il-prossimo-treno-per-firenze",
+      "italian": "A che ora parte il prossimo treno per Firenze?",
+      "translation": {
+        "en": "What time does the next train to Florence leave?",
+        "de": "Wann fährt der nächste Zug nach Florenz?"
+      },
+      "tags": [
+        "times",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-parte-alle-dieci-e-un-quarto",
+      "italian": "Parte alle dieci e un quarto.",
+      "translation": {
+        "en": "It leaves at quarter past ten.",
+        "de": "Er fährt um Viertel nach zehn."
+      },
+      "tags": [
+        "staff",
+        "times",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-da-quale-binario-parte",
+      "italian": "Da quale binario parte?",
+      "translation": {
+        "en": "Which platform does it leave from?",
+        "de": "Von welchem Gleis fährt er ab?"
+      },
+      "tags": [
+        "platforms",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-dal-binario-tre",
+      "italian": "Dal binario tre.",
+      "translation": {
+        "en": "From platform three.",
+        "de": "Von Gleis drei."
+      },
+      "tags": [
+        "staff",
+        "platforms",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-e-diretto",
+      "italian": "È diretto?",
+      "translation": {
+        "en": "Is it direct?",
+        "de": "Fährt er direkt?"
+      },
+      "tags": [
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-no-deve-cambiare-a-bologna",
+      "italian": "No, deve cambiare a Bologna.",
+      "translation": {
+        "en": "No, you have to change in Bologna.",
+        "de": "Nein, Sie müssen in Bologna umsteigen."
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-il-treno-e-in-ritardo",
+      "italian": "Il treno è in ritardo?",
+      "translation": {
+        "en": "Is the train late?",
+        "de": "Hat der Zug Verspätung?"
+      },
+      "tags": [
+        "delays",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-si-di-venti-minuti",
+      "italian": "Sì, di venti minuti.",
+      "translation": {
+        "en": "Yes, by twenty minutes.",
+        "de": "Ja, zwanzig Minuten."
+      },
+      "tags": [
+        "staff",
+        "delays",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-oggi-c-e-uno-sciopero",
+      "italian": "Oggi c'è uno sciopero.",
+      "translation": {
+        "en": "There's a strike today.",
+        "de": "Heute wird gestreikt."
+      },
+      "tags": [
+        "staff",
+        "delays"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-il-treno-e-soppresso",
+      "italian": "Il treno è soppresso.",
+      "translation": {
+        "en": "The train is cancelled.",
+        "de": "Der Zug fällt aus."
+      },
+      "tags": [
+        "staff",
+        "delays"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-c-e-un-altro-treno-per-firenze",
+      "italian": "C'è un altro treno per Firenze?",
+      "translation": {
+        "en": "Is there another train to Florence?",
+        "de": "Gibt es einen anderen Zug nach Florenz?"
+      },
+      "tags": [
+        "delays",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-il-prossimo-parte-tra-un-ora",
+      "italian": "Il prossimo parte tra un'ora.",
+      "translation": {
+        "en": "The next one leaves in an hour.",
+        "de": "Der nächste fährt in einer Stunde."
+      },
+      "tags": [
+        "staff",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-scusi-questo-treno-va-a-firenze",
+      "italian": "Scusi, questo treno va a Firenze?",
+      "translation": {
+        "en": "Excuse me, does this train go to Florence?",
+        "de": "Entschuldigung, fährt dieser Zug nach Florenz?"
+      },
+      "tags": [
+        "platforms",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-si-ferma-a-firenze",
+      "italian": "Sì, ferma a Firenze.",
+      "translation": {
+        "en": "Yes, it stops in Florence.",
+        "de": "Ja, er hält in Florenz."
+      },
+      "tags": [
+        "platforms"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-e-libero-questo-posto",
+      "italian": "È libero questo posto?",
+      "translation": {
+        "en": "Is this seat free?",
+        "de": "Ist dieser Platz frei?"
+      },
+      "tags": [
+        "on-board",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-si-prego",
+      "italian": "Sì, prego.",
+      "translation": {
+        "en": "Yes, go ahead.",
+        "de": "Ja, bitte."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-biglietti-prego",
+      "italian": "Biglietti, prego.",
+      "translation": {
+        "en": "Tickets, please.",
+        "de": "Die Fahrkarten, bitte."
+      },
+      "tags": [
+        "staff",
+        "on-board"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-ecco-il-mio-biglietto",
+      "italian": "Ecco il mio biglietto.",
+      "translation": {
+        "en": "Here's my ticket.",
+        "de": "Hier ist meine Fahrkarte."
+      },
+      "tags": [
+        "on-board",
+        "tickets"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-il-biglietto-non-e-convalidato",
+      "italian": "Il biglietto non è convalidato.",
+      "translation": {
+        "en": "Your ticket isn't validated.",
+        "de": "Ihre Fahrkarte ist nicht entwertet."
+      },
+      "tags": [
+        "staff",
+        "validation",
+        "on-board"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-mi-scusi-non-lo-sapevo",
+      "italian": "Mi scusi, non lo sapevo.",
+      "translation": {
+        "en": "I'm sorry, I didn't know.",
+        "de": "Entschuldigung, das wusste ich nicht."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-qual-e-la-prossima-fermata",
+      "italian": "Qual è la prossima fermata?",
+      "translation": {
+        "en": "What's the next stop?",
+        "de": "Was ist der nächste Halt?"
+      },
+      "tags": [
+        "on-board",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "train-la-prossima-fermata-e-bologna",
+      "italian": "La prossima fermata è Bologna.",
+      "translation": {
+        "en": "The next stop is Bologna.",
+        "de": "Der nächste Halt ist Bologna."
+      },
+      "tags": [
+        "staff",
+        "on-board"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-buongiorno"
+        },
+        {
+          "speaker": {
+            "en": "Ticket clerk",
+            "de": "Fahrkartenverkauf"
+          },
+          "isLearner": false,
+          "phraseId": "train-buongiorno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-un-biglietto-per-firenze-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Ticket clerk",
+            "de": "Fahrkartenverkauf"
+          },
+          "isLearner": false,
+          "phraseId": "train-solo-andata-o-andata-e-ritorno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-andata-e-ritorno-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Ticket clerk",
+            "de": "Fahrkartenverkauf"
+          },
+          "isLearner": false,
+          "phraseId": "train-prima-o-seconda-classe"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-seconda-classe"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-quanto-costa"
+        },
+        {
+          "speaker": {
+            "en": "Ticket clerk",
+            "de": "Fahrkartenverkauf"
+          },
+          "isLearner": false,
+          "phraseId": "train-sono-trentadue-euro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-devo-convalidare-il-biglietto"
+        },
+        {
+          "speaker": {
+            "en": "Ticket clerk",
+            "de": "Fahrkartenverkauf"
+          },
+          "isLearner": false,
+          "phraseId": "train-si-prima-di-salire-sul-treno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-a-che-ora-parte-il-prossimo-treno-per-firenze"
+        },
+        {
+          "speaker": {
+            "en": "Ticket clerk",
+            "de": "Fahrkartenverkauf"
+          },
+          "isLearner": false,
+          "phraseId": "train-parte-alle-dieci-e-un-quarto"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-da-quale-binario-parte"
+        },
+        {
+          "speaker": {
+            "en": "Ticket clerk",
+            "de": "Fahrkartenverkauf"
+          },
+          "isLearner": false,
+          "phraseId": "train-dal-binario-tre"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-e-diretto"
+        },
+        {
+          "speaker": {
+            "en": "Ticket clerk",
+            "de": "Fahrkartenverkauf"
+          },
+          "isLearner": false,
+          "phraseId": "train-no-deve-cambiare-a-bologna"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-il-treno-e-in-ritardo"
+        },
+        {
+          "speaker": {
+            "en": "Station staff",
+            "de": "Bahnpersonal"
+          },
+          "isLearner": false,
+          "phraseId": "train-oggi-c-e-uno-sciopero"
+        },
+        {
+          "speaker": {
+            "en": "Station staff",
+            "de": "Bahnpersonal"
+          },
+          "isLearner": false,
+          "phraseId": "train-il-treno-e-soppresso"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-c-e-un-altro-treno-per-firenze"
+        },
+        {
+          "speaker": {
+            "en": "Station staff",
+            "de": "Bahnpersonal"
+          },
+          "isLearner": false,
+          "phraseId": "train-il-prossimo-parte-tra-un-ora"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-dov-e-la-macchinetta-per-convalidare"
+        },
+        {
+          "speaker": {
+            "en": "Passenger",
+            "de": "Fahrgast"
+          },
+          "isLearner": false,
+          "phraseId": "train-e-li-all-inizio-del-binario"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-scusi-questo-treno-va-a-firenze"
+        },
+        {
+          "speaker": {
+            "en": "Passenger",
+            "de": "Fahrgast"
+          },
+          "isLearner": false,
+          "phraseId": "train-si-ferma-a-firenze"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-il-treno-e-in-ritardo"
+        },
+        {
+          "speaker": {
+            "en": "Passenger",
+            "de": "Fahrgast"
+          },
+          "isLearner": false,
+          "phraseId": "train-si-di-venti-minuti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-e-libero-questo-posto"
+        },
+        {
+          "speaker": {
+            "en": "Passenger",
+            "de": "Fahrgast"
+          },
+          "isLearner": false,
+          "phraseId": "train-si-prego"
+        },
+        {
+          "speaker": {
+            "en": "Conductor",
+            "de": "Zugbegleiter"
+          },
+          "isLearner": false,
+          "phraseId": "train-biglietti-prego"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-ecco-il-mio-biglietto"
+        },
+        {
+          "speaker": {
+            "en": "Conductor",
+            "de": "Zugbegleiter"
+          },
+          "isLearner": false,
+          "phraseId": "train-il-biglietto-non-e-convalidato"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-mi-scusi-non-lo-sapevo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-qual-e-la-prossima-fermata"
+        },
+        {
+          "speaker": {
+            "en": "Conductor",
+            "de": "Zugbegleiter"
+          },
+          "isLearner": false,
+          "phraseId": "train-la-prossima-fermata-e-bologna"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "train-grazie"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+/*
+ * "Italian café" palette shared by all pages. Hosts link this file
+ * (_content/Shared.UI/theme.css) before their own styles; the components'
+ * scoped CSS reads these variables.
+ *
+ * Contrast (WCAG AA) was checked for these pairs; recheck if a colour changes:
+ * white on terracotta 4.95:1, terracotta-dark on cream 5.99:1,
+ * sage-text on sage 5.99:1, ink on sage 12:1.
+ */
+:root {
+    /* Cards: dialogues, flashcards, exercises, situation cards. */
+    --cafe-cream: #faf6ee;
+    --cafe-border: #ebdfc9;
+    --cafe-border-strong: #ddcdb2;  /* answer buttons, text box */
+    --cafe-separator: #d9c4a0;      /* dashed line on a flashcard */
+
+    /* Accent: labels, prompts, arrows, the main button. */
+    --cafe-terracotta: #b5532f;
+    --cafe-terracotta-dark: #9a4527;  /* prompt text, hover */
+    --cafe-terracotta-tint: #f8e6dc;  /* selected pair, hover on light buttons */
+
+    /* The learner's side: dialogue bubbles and flashcard answers. */
+    --cafe-sage: #dfecd6;
+    --cafe-sage-text: #35602a;
+
+    --cafe-ink: #1f2933;
+
+    /* Header bar (white text on it is 14:1). Keep theme_color in the web
+       manifest in step with it, so the phone's status bar matches. */
+    --cafe-espresso: #3b2418;
+
+    --cafe-shadow: 0 1px 3px rgba(60, 40, 20, 0.12);
+    --cafe-shadow-small: 0 1px 2px rgba(60, 40, 20, 0.12);
+    --cafe-shadow-learner: 0 1px 2px rgba(40, 70, 30, 0.12);
+}

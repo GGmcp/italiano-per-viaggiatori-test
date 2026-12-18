@@ -1,0 +1,761 @@
+{
+  "$schema": "../schema.json",
+  "id": "beach",
+  "order": 8,
+  "level": "A1",
+  "icon": "🏖️",
+  "title": {
+    "en": "At the beach",
+    "de": "Am Strand"
+  },
+  "phrases": [
+    {
+      "id": "beach-scusi-dov-e-la-spiaggia-libera",
+      "italian": "Scusi, dov'è la spiaggia libera?",
+      "translation": {
+        "en": "Excuse me, where is the free beach?",
+        "de": "Entschuldigung, wo ist der freie Strand?"
+      },
+      "tags": [
+        "directions",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-dopo-il-secondo-stabilimento",
+      "italian": "Dopo il secondo stabilimento, a sinistra.",
+      "translation": {
+        "en": "After the second beach club, on the left.",
+        "de": "Nach dem zweiten Strandbad, links."
+      },
+      "tags": [
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-la-spiaggia-libera-e-gratis",
+      "italian": "La spiaggia libera è gratis, ma non ci sono ombrelloni.",
+      "translation": {
+        "en": "The free beach costs nothing, but there are no umbrellas.",
+        "de": "Der freie Strand kostet nichts, aber es gibt keine Sonnenschirme."
+      },
+      "tags": [
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-negli-stabilimenti-si-paga",
+      "italian": "Negli stabilimenti si pagano l'ombrellone e i lettini.",
+      "translation": {
+        "en": "At the beach clubs you pay for the umbrella and the sunbeds.",
+        "de": "In den Strandbädern zahlt man für Schirm und Liegen."
+      },
+      "tags": [
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-non-si-puo-lasciare-l-asciugamano",
+      "italian": "E non si può lasciare l'asciugamano per tenere il posto.",
+      "translation": {
+        "en": "And you can't leave your towel to save a spot.",
+        "de": "Und man darf kein Handtuch liegen lassen, um sich einen Platz freizuhalten."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-avete-un-ombrellone-libero",
+      "italian": "Buongiorno, avete un ombrellone libero?",
+      "translation": {
+        "en": "Good morning, do you have a free umbrella?",
+        "de": "Guten Morgen, haben Sie einen freien Sonnenschirm?"
+      },
+      "tags": [
+        "beach-club",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-ombrellone-e-due-lettini-venti-euro",
+      "italian": "Sì, ombrellone e due lettini: venti euro al giorno.",
+      "translation": {
+        "en": "Yes, an umbrella and two sunbeds: twenty euros a day.",
+        "de": "Ja, Schirm und zwei Liegen: zwanzig Euro pro Tag."
+      },
+      "tags": [
+        "beach-club",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-e-per-mezza-giornata",
+      "italian": "E per mezza giornata?",
+      "translation": {
+        "en": "And for half a day?",
+        "de": "Und für einen halben Tag?"
+      },
+      "tags": [
+        "beach-club",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-dopo-le-due-quattordici-euro",
+      "italian": "Dopo le due, quattordici euro.",
+      "translation": {
+        "en": "After two o'clock, fourteen euros.",
+        "de": "Ab vierzehn Uhr vierzehn Euro."
+      },
+      "tags": [
+        "beach-club",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-si-puo-avere-in-prima-fila",
+      "italian": "Si può avere in prima fila?",
+      "translation": {
+        "en": "Can we have one in the front row?",
+        "de": "Geht einer in der ersten Reihe?"
+      },
+      "tags": [
+        "beach-club",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-la-prima-fila-e-tutta-prenotata",
+      "italian": "La prima fila è tutta prenotata. C'è posto in quarta fila.",
+      "translation": {
+        "en": "The front row is fully booked. There's space in the fourth row.",
+        "de": "Die erste Reihe ist ausgebucht. In der vierten Reihe ist noch Platz."
+      },
+      "tags": [
+        "beach-club"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-il-vostro-e-il-numero-ventitre",
+      "italian": "Il vostro è il numero ventitré.",
+      "translation": {
+        "en": "Yours is number twenty-three.",
+        "de": "Ihrer ist die Nummer dreiundzwanzig."
+      },
+      "tags": [
+        "beach-club",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-dove-sono-le-docce",
+      "italian": "Dove sono le docce?",
+      "translation": {
+        "en": "Where are the showers?",
+        "de": "Wo sind die Duschen?"
+      },
+      "tags": [
+        "services",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-la-doccia-calda-e-a-gettone",
+      "italian": "Lì in fondo. La doccia calda è a gettone.",
+      "translation": {
+        "en": "Down there. The hot shower takes tokens.",
+        "de": "Dort hinten. Die warme Dusche funktioniert mit Münzen."
+      },
+      "tags": [
+        "services"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-c-e-una-cabina-per-cambiarsi",
+      "italian": "C'è una cabina per cambiarsi?",
+      "translation": {
+        "en": "Is there a cabin to get changed?",
+        "de": "Gibt es eine Kabine zum Umziehen?"
+      },
+      "tags": [
+        "services",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-il-cane-non-puo-entrare",
+      "italian": "Il cane non può entrare: c'è una spiaggia per cani più avanti.",
+      "translation": {
+        "en": "Dogs can't come in: there's a dog beach further on.",
+        "de": "Hunde dürfen nicht hinein: Weiter vorne gibt es einen Hundestrand."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-non-si-gioca-a-pallone",
+      "italian": "E non si gioca a pallone tra gli ombrelloni.",
+      "translation": {
+        "en": "And no ball games between the umbrellas.",
+        "de": "Und zwischen den Schirmen wird nicht Ball gespielt."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-una-granita-al-limone",
+      "italian": "Una granita al limone, per favore.",
+      "translation": {
+        "en": "A lemon granita, please.",
+        "de": "Eine Zitronen-Granita, bitte."
+      },
+      "tags": [
+        "bar"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-paga-adesso-o-la-segno",
+      "italian": "Paga adesso o la segno sull'ombrellone?",
+      "translation": {
+        "en": "Will you pay now, or shall I put it on your umbrella?",
+        "de": "Zahlen Sie gleich, oder soll ich es auf Ihren Schirm schreiben?"
+      },
+      "tags": [
+        "bar",
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-la-segni-sul-numero-ventitre",
+      "italian": "La segni sul numero ventitré, grazie.",
+      "translation": {
+        "en": "Put it on number twenty-three, thanks.",
+        "de": "Schreiben Sie es auf Nummer dreiundzwanzig, danke."
+      },
+      "tags": [
+        "bar",
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-avete-la-crema-solare",
+      "italian": "Avete la crema solare?",
+      "translation": {
+        "en": "Do you have sunscreen?",
+        "de": "Haben Sie Sonnencreme?"
+      },
+      "tags": [
+        "sun",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-la-trova-in-farmacia",
+      "italian": "No, la trova in farmacia o nei negozi sul lungomare.",
+      "translation": {
+        "en": "No, you'll find it at the pharmacy or in the shops on the seafront.",
+        "de": "Nein, die gibt es in der Apotheke oder in den Läden an der Strandpromenade."
+      },
+      "tags": [
+        "sun"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-c-e-la-bandiera-rossa",
+      "italian": "Oggi non si può fare il bagno: c'è la bandiera rossa.",
+      "translation": {
+        "en": "No swimming today: the red flag is up.",
+        "de": "Heute ist Baden verboten: Die rote Flagge ist gehisst."
+      },
+      "tags": [
+        "safety",
+        "rules"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-perche-il-mare-sembra-calmo",
+      "italian": "Perché? Il mare sembra calmo.",
+      "translation": {
+        "en": "Why? The sea looks calm.",
+        "de": "Warum? Das Meer sieht ruhig aus."
+      },
+      "tags": [
+        "safety",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-ci-sono-le-correnti",
+      "italian": "Ci sono correnti forti. Forse domani.",
+      "translation": {
+        "en": "There are strong currents. Maybe tomorrow.",
+        "de": "Es gibt starke Strömungen. Vielleicht morgen."
+      },
+      "tags": [
+        "safety"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-ci-sono-meduse-oggi",
+      "italian": "Ci sono meduse oggi?",
+      "translation": {
+        "en": "Are there jellyfish today?",
+        "de": "Gibt es heute Quallen?"
+      },
+      "tags": [
+        "safety",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-faccia-attenzione-vicino-agli-scogli",
+      "italian": "Qualcuna. Faccia attenzione vicino agli scogli.",
+      "translation": {
+        "en": "A few. Be careful near the rocks.",
+        "de": "Ein paar. Passen Sie bei den Felsen auf."
+      },
+      "tags": [
+        "safety"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-mi-ha-punto-una-medusa",
+      "italian": "Mi ha punto una medusa!",
+      "translation": {
+        "en": "A jellyfish stung me!",
+        "de": "Mich hat eine Qualle erwischt!"
+      },
+      "tags": [
+        "safety",
+        "health"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-venga-le-metto-il-gel",
+      "italian": "Venga, le metto il gel. Se brucia ancora, vada in farmacia.",
+      "translation": {
+        "en": "Come, I'll put some gel on it. If it still burns, go to a pharmacy.",
+        "de": "Kommen Sie, ich mache Gel darauf. Wenn es weiter brennt, gehen Sie in die Apotheke."
+      },
+      "tags": [
+        "safety",
+        "health"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-quanto-costa-il-pedalo-per-un-ora",
+      "italian": "Quanto costa il pedalò per un'ora?",
+      "translation": {
+        "en": "How much is the pedal boat for an hour?",
+        "de": "Was kostet das Tretboot für eine Stunde?"
+      },
+      "tags": [
+        "rental",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-quindici-euro-il-sup-dieci",
+      "italian": "Quindici euro. Il SUP, dieci.",
+      "translation": {
+        "en": "Fifteen euros. The SUP, ten.",
+        "de": "Fünfzehn Euro. Das SUP zehn."
+      },
+      "tags": [
+        "rental",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-prendo-il-sup-per-un-ora",
+      "italian": "Prendo il SUP per un'ora.",
+      "translation": {
+        "en": "I'll take the SUP for an hour.",
+        "de": "Ich nehme das SUP für eine Stunde."
+      },
+      "tags": [
+        "rental"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-mi-lascia-un-documento",
+      "italian": "Mi lascia un documento, per favore?",
+      "translation": {
+        "en": "Could you leave me an ID, please?",
+        "de": "Lassen Sie mir bitte einen Ausweis da?"
+      },
+      "tags": [
+        "rental",
+        "documents"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-li-si-tocca",
+      "italian": "Lì si tocca?",
+      "translation": {
+        "en": "Can you stand there?",
+        "de": "Kann man dort stehen?"
+      },
+      "tags": [
+        "safety",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "beach-fino-alla-boa-si",
+      "italian": "Fino alla boa sì, poi è profondo. Non vada oltre le boe.",
+      "translation": {
+        "en": "Up to the buoy, yes, then it's deep. Don't go past the buoys.",
+        "de": "Bis zur Boje ja, dann wird es tief. Fahren Sie nicht über die Bojen hinaus."
+      },
+      "tags": [
+        "safety",
+        "rental"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-scusi-dov-e-la-spiaggia-libera"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "beach-dopo-il-secondo-stabilimento"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "beach-la-spiaggia-libera-e-gratis"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "beach-negli-stabilimenti-si-paga"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "beach-non-si-puo-lasciare-l-asciugamano"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-avete-un-ombrellone-libero"
+        },
+        {
+          "speaker": {
+            "en": "Beach club",
+            "de": "Strandbad"
+          },
+          "isLearner": false,
+          "phraseId": "beach-ombrellone-e-due-lettini-venti-euro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-e-per-mezza-giornata"
+        },
+        {
+          "speaker": {
+            "en": "Beach club",
+            "de": "Strandbad"
+          },
+          "isLearner": false,
+          "phraseId": "beach-dopo-le-due-quattordici-euro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-si-puo-avere-in-prima-fila"
+        },
+        {
+          "speaker": {
+            "en": "Beach club",
+            "de": "Strandbad"
+          },
+          "isLearner": false,
+          "phraseId": "beach-la-prima-fila-e-tutta-prenotata"
+        },
+        {
+          "speaker": {
+            "en": "Beach club",
+            "de": "Strandbad"
+          },
+          "isLearner": false,
+          "phraseId": "beach-il-vostro-e-il-numero-ventitre"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-dove-sono-le-docce"
+        },
+        {
+          "speaker": {
+            "en": "Beach club",
+            "de": "Strandbad"
+          },
+          "isLearner": false,
+          "phraseId": "beach-la-doccia-calda-e-a-gettone"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-c-e-una-cabina-per-cambiarsi"
+        },
+        {
+          "speaker": {
+            "en": "Beach club",
+            "de": "Strandbad"
+          },
+          "isLearner": false,
+          "phraseId": "beach-il-cane-non-puo-entrare"
+        },
+        {
+          "speaker": {
+            "en": "Beach club",
+            "de": "Strandbad"
+          },
+          "isLearner": false,
+          "phraseId": "beach-non-si-gioca-a-pallone"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-una-granita-al-limone"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "beach-paga-adesso-o-la-segno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-la-segni-sul-numero-ventitre"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-avete-la-crema-solare"
+        },
+        {
+          "speaker": {
+            "en": "Barista",
+            "de": "Barista"
+          },
+          "isLearner": false,
+          "phraseId": "beach-la-trova-in-farmacia"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Lifeguard",
+            "de": "Rettungsschwimmer"
+          },
+          "isLearner": false,
+          "phraseId": "beach-c-e-la-bandiera-rossa"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-perche-il-mare-sembra-calmo"
+        },
+        {
+          "speaker": {
+            "en": "Lifeguard",
+            "de": "Rettungsschwimmer"
+          },
+          "isLearner": false,
+          "phraseId": "beach-ci-sono-le-correnti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-ci-sono-meduse-oggi"
+        },
+        {
+          "speaker": {
+            "en": "Lifeguard",
+            "de": "Rettungsschwimmer"
+          },
+          "isLearner": false,
+          "phraseId": "beach-faccia-attenzione-vicino-agli-scogli"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-mi-ha-punto-una-medusa"
+        },
+        {
+          "speaker": {
+            "en": "Lifeguard",
+            "de": "Rettungsschwimmer"
+          },
+          "isLearner": false,
+          "phraseId": "beach-venga-le-metto-il-gel"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-quanto-costa-il-pedalo-per-un-ora"
+        },
+        {
+          "speaker": {
+            "en": "Rental",
+            "de": "Verleih"
+          },
+          "isLearner": false,
+          "phraseId": "beach-quindici-euro-il-sup-dieci"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-prendo-il-sup-per-un-ora"
+        },
+        {
+          "speaker": {
+            "en": "Rental",
+            "de": "Verleih"
+          },
+          "isLearner": false,
+          "phraseId": "beach-mi-lascia-un-documento"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "beach-li-si-tocca"
+        },
+        {
+          "speaker": {
+            "en": "Rental",
+            "de": "Verleih"
+          },
+          "isLearner": false,
+          "phraseId": "beach-fino-alla-boa-si"
+        }
+      ]
+    }
+  ]
+}

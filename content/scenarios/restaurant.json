@@ -1,0 +1,797 @@
+{
+  "$schema": "../schema.json",
+  "id": "restaurant",
+  "order": 2,
+  "level": "A1",
+  "icon": "🍝",
+  "title": {
+    "en": "At the restaurant",
+    "de": "Im Restaurant"
+  },
+  "phrases": [
+    {
+      "id": "restaurant-buonasera",
+      "italian": "Buonasera!",
+      "translation": {
+        "en": "Good evening!",
+        "de": "Guten Abend!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-un-tavolo-per-due-per-favore",
+      "italian": "Un tavolo per due, per favore.",
+      "translation": {
+        "en": "A table for two, please.",
+        "de": "Einen Tisch für zwei, bitte."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-avete-prenotato",
+      "italian": "Avete prenotato?",
+      "translation": {
+        "en": "Do you have a reservation?",
+        "de": "Haben Sie reserviert?"
+      },
+      "tags": [
+        "staff",
+        "arriving"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-no-non-abbiamo-prenotato",
+      "italian": "No, non abbiamo prenotato.",
+      "translation": {
+        "en": "No, we haven't booked.",
+        "de": "Nein, wir haben nicht reserviert."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-ho-una-prenotazione-per-le-otto",
+      "italian": "Ho una prenotazione per le otto.",
+      "translation": {
+        "en": "I have a reservation for eight o'clock.",
+        "de": "Ich habe eine Reservierung für acht Uhr."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-dentro-o-fuori",
+      "italian": "Dentro o fuori?",
+      "translation": {
+        "en": "Inside or outside?",
+        "de": "Drinnen oder draußen?"
+      },
+      "tags": [
+        "staff",
+        "arriving"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-fuori-se-possibile",
+      "italian": "Fuori, se possibile.",
+      "translation": {
+        "en": "Outside, if possible.",
+        "de": "Draußen, wenn möglich."
+      },
+      "tags": [
+        "arriving"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-prego-accomodatevi",
+      "italian": "Prego, accomodatevi.",
+      "translation": {
+        "en": "Please, have a seat.",
+        "de": "Bitte, nehmen Sie Platz."
+      },
+      "tags": [
+        "staff",
+        "arriving"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-possiamo-avere-il-menu-per-favore",
+      "italian": "Possiamo avere il menù, per favore?",
+      "translation": {
+        "en": "Can we have the menu, please?",
+        "de": "Können wir bitte die Speisekarte haben?"
+      },
+      "tags": [
+        "ordering",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-siete-pronti-per-ordinare",
+      "italian": "Siete pronti per ordinare?",
+      "translation": {
+        "en": "Are you ready to order?",
+        "de": "Möchten Sie schon bestellen?"
+      },
+      "tags": [
+        "staff",
+        "ordering"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-cosa-mi-consiglia",
+      "italian": "Cosa mi consiglia?",
+      "translation": {
+        "en": "What do you recommend?",
+        "de": "Was empfehlen Sie mir?"
+      },
+      "tags": [
+        "ordering",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-il-piatto-del-giorno-e-la-lasagna",
+      "italian": "Il piatto del giorno è la lasagna.",
+      "translation": {
+        "en": "The dish of the day is lasagne.",
+        "de": "Das Tagesgericht ist Lasagne."
+      },
+      "tags": [
+        "staff",
+        "food"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-per-primo-prendo-gli-spaghetti-alle-vongole",
+      "italian": "Per primo prendo gli spaghetti alle vongole.",
+      "translation": {
+        "en": "As a first course, I'll have spaghetti with clams.",
+        "de": "Als ersten Gang nehme ich Spaghetti mit Venusmuscheln."
+      },
+      "tags": [
+        "ordering",
+        "food"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-per-secondo-il-pesce-del-giorno",
+      "italian": "Per secondo, il pesce del giorno.",
+      "translation": {
+        "en": "For the main course, the fish of the day.",
+        "de": "Als Hauptgang den Fisch des Tages."
+      },
+      "tags": [
+        "ordering",
+        "food"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-e-da-bere",
+      "italian": "E da bere?",
+      "translation": {
+        "en": "And to drink?",
+        "de": "Und zu trinken?"
+      },
+      "tags": [
+        "staff",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-mezzo-litro-di-vino-rosso-della-casa",
+      "italian": "Mezzo litro di vino rosso della casa.",
+      "translation": {
+        "en": "Half a litre of the house red wine.",
+        "de": "Einen halben Liter roten Hauswein."
+      },
+      "tags": [
+        "ordering",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-una-bottiglia-d-acqua-naturale",
+      "italian": "Una bottiglia d'acqua naturale.",
+      "translation": {
+        "en": "A bottle of still water.",
+        "de": "Eine Flasche stilles Wasser."
+      },
+      "tags": [
+        "ordering",
+        "drinks"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-non-mangio-carne",
+      "italian": "Non mangio carne.",
+      "translation": {
+        "en": "I don't eat meat.",
+        "de": "Ich esse kein Fleisch."
+      },
+      "tags": [
+        "dietary"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-avete-piatti-vegetariani",
+      "italian": "Avete piatti vegetariani?",
+      "translation": {
+        "en": "Do you have vegetarian dishes?",
+        "de": "Haben Sie vegetarische Gerichte?"
+      },
+      "tags": [
+        "dietary",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-si-certo-il-risotto-ai-funghi-e-vegetariano",
+      "italian": "Sì, certo. Il risotto ai funghi è vegetariano.",
+      "translation": {
+        "en": "Yes, of course. The mushroom risotto is vegetarian.",
+        "de": "Ja, natürlich. Das Pilzrisotto ist vegetarisch."
+      },
+      "tags": [
+        "staff",
+        "dietary",
+        "food"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-ho-un-allergia-alle-arachidi",
+      "italian": "Ho un'allergia alle arachidi.",
+      "translation": {
+        "en": "I have a peanut allergy.",
+        "de": "Ich habe eine Erdnussallergie."
+      },
+      "tags": [
+        "dietary"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-chiedo-in-cucina",
+      "italian": "Chiedo in cucina.",
+      "translation": {
+        "en": "I'll ask in the kitchen.",
+        "de": "Ich frage in der Küche nach."
+      },
+      "tags": [
+        "staff",
+        "dietary"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-avete-piatti-senza-glutine",
+      "italian": "Avete piatti senza glutine?",
+      "translation": {
+        "en": "Do you have gluten-free dishes?",
+        "de": "Haben Sie glutenfreie Gerichte?"
+      },
+      "tags": [
+        "dietary",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-c-e-glutine-in-questo-piatto",
+      "italian": "C'è glutine in questo piatto?",
+      "translation": {
+        "en": "Is there gluten in this dish?",
+        "de": "Enthält dieses Gericht Gluten?"
+      },
+      "tags": [
+        "dietary",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-tutto-bene",
+      "italian": "Tutto bene?",
+      "translation": {
+        "en": "Is everything all right?",
+        "de": "Ist alles in Ordnung?"
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-si-e-buonissimo",
+      "italian": "Sì, è buonissimo!",
+      "translation": {
+        "en": "Yes, it's delicious!",
+        "de": "Ja, es ist köstlich!"
+      },
+      "tags": [
+        "politeness",
+        "food"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-ancora-un-po-di-pane-per-favore",
+      "italian": "Ancora un po' di pane, per favore.",
+      "translation": {
+        "en": "A bit more bread, please.",
+        "de": "Noch etwas Brot, bitte."
+      },
+      "tags": [
+        "ordering",
+        "food"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-certo",
+      "italian": "Certo.",
+      "translation": {
+        "en": "Of course.",
+        "de": "Natürlich."
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-scusi",
+      "italian": "Scusi!",
+      "translation": {
+        "en": "Excuse me!",
+        "de": "Entschuldigung!"
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-il-conto-per-favore",
+      "italian": "Il conto, per favore.",
+      "translation": {
+        "en": "The bill, please.",
+        "de": "Die Rechnung, bitte."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-il-coperto-e-incluso",
+      "italian": "Il coperto è incluso?",
+      "translation": {
+        "en": "Is the cover charge included?",
+        "de": "Ist das Gedeck inbegriffen?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-si-il-coperto-e-incluso-nel-conto",
+      "italian": "Sì, il coperto è incluso nel conto.",
+      "translation": {
+        "en": "Yes, the cover charge is included in the bill.",
+        "de": "Ja, das Gedeck ist in der Rechnung enthalten."
+      },
+      "tags": [
+        "staff",
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-il-servizio-e-compreso",
+      "italian": "Il servizio è compreso?",
+      "translation": {
+        "en": "Is service included?",
+        "de": "Ist die Bedienung inbegriffen?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-possiamo-pagare-separatamente",
+      "italian": "Possiamo pagare separatamente?",
+      "translation": {
+        "en": "Can we pay separately?",
+        "de": "Können wir getrennt zahlen?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-posso-pagare-con-la-carta",
+      "italian": "Posso pagare con la carta?",
+      "translation": {
+        "en": "Can I pay by card?",
+        "de": "Kann ich mit Karte zahlen?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "restaurant-grazie-arrivederci",
+      "italian": "Grazie, arrivederci!",
+      "translation": {
+        "en": "Thank you, goodbye!",
+        "de": "Danke, auf Wiedersehen!"
+      },
+      "tags": [
+        "greetings",
+        "politeness"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-buonasera"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-buonasera"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-un-tavolo-per-due-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-avete-prenotato"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-no-non-abbiamo-prenotato"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-dentro-o-fuori"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-fuori-se-possibile"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-prego-accomodatevi"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-possiamo-avere-il-menu-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-certo"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-siete-pronti-per-ordinare"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-cosa-mi-consiglia"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-il-piatto-del-giorno-e-la-lasagna"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-per-primo-prendo-gli-spaghetti-alle-vongole"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-per-secondo-il-pesce-del-giorno"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-e-da-bere"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-mezzo-litro-di-vino-rosso-della-casa"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-una-bottiglia-d-acqua-naturale"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-non-mangio-carne"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-avete-piatti-vegetariani"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-si-certo-il-risotto-ai-funghi-e-vegetariano"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-ho-un-allergia-alle-arachidi"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-chiedo-in-cucina"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-tutto-bene"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-si-e-buonissimo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-ancora-un-po-di-pane-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-certo"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-scusi"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-il-conto-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-certo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-il-coperto-e-incluso"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-si-il-coperto-e-incluso-nel-conto"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-possiamo-pagare-separatamente"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-certo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-posso-pagare-con-la-carta"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-certo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "restaurant-grazie-arrivederci"
+        },
+        {
+          "speaker": {
+            "en": "Waiter",
+            "de": "Kellner"
+          },
+          "isLearner": false,
+          "phraseId": "restaurant-grazie-arrivederci"
+        }
+      ]
+    }
+  ]
+}

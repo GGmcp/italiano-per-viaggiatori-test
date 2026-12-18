@@ -1,0 +1,819 @@
+/* _content/Shared.UI/Components/LanguageSwitch.razor.rz.scp.css */
+.language-switch[b-k0d4zvivmb] {
+    display: flex;
+    gap: 0.25rem;
+}
+
+.language-switch button[b-k0d4zvivmb] {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 0.5rem;
+    border: 2px solid #fff;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.language-switch button[aria-pressed="true"][b-k0d4zvivmb] {
+    background: #fff;
+    color: var(--cafe-espresso);
+}
+
+.language-switch button:focus-visible[b-k0d4zvivmb] {
+    outline: 3px solid #ffd54f;
+    outline-offset: 2px;
+}
+/* _content/Shared.UI/Components/UpdateBanner.razor.rz.scp.css */
+.update-banner[b-5cfqkiw3t6] {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+    border-top: 3px solid var(--cafe-terracotta);
+    background: var(--cafe-cream);
+    box-shadow: 0 -2px 8px rgba(60, 40, 20, 0.18);
+    color: var(--cafe-ink);
+}
+
+.update-message[b-5cfqkiw3t6] {
+    margin: 0;
+    font-weight: 600;
+}
+
+.update-actions[b-5cfqkiw3t6] {
+    display: flex;
+    gap: 0.5rem;
+    margin-left: auto;
+}
+
+.update-actions button[b-5cfqkiw3t6] {
+    min-height: 44px;
+    padding: 0 1rem;
+    border-radius: 0.75rem;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.update-later[b-5cfqkiw3t6] {
+    border: 2px solid var(--cafe-border-strong);
+    background: transparent;
+    color: var(--cafe-terracotta-dark);
+}
+
+.update-later:hover[b-5cfqkiw3t6] {
+    background: var(--cafe-terracotta-tint);
+}
+
+.update-now[b-5cfqkiw3t6] {
+    border: none;
+    background: var(--cafe-terracotta);
+    color: #fff;
+}
+
+.update-now:hover[b-5cfqkiw3t6] {
+    background: var(--cafe-terracotta-dark);
+}
+
+.update-now:disabled[b-5cfqkiw3t6] {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.update-actions button:focus-visible[b-5cfqkiw3t6] {
+    outline: 3px solid #1b6ec2;
+    outline-offset: 2px;
+}
+/* _content/Shared.UI/Layout/MainLayout.razor.rz.scp.css */
+.app-header[b-mzhi6ofrz0] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    min-height: 3.5rem;
+    padding: 0 1rem;
+    background: var(--cafe-espresso);
+}
+
+.app-title[b-mzhi6ofrz0] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.app-title:focus-visible[b-mzhi6ofrz0] {
+    outline: 3px solid #ffd54f;
+    outline-offset: 2px;
+}
+
+.app-main[b-mzhi6ofrz0] {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+/* _content/Shared.UI/Pages/FlashcardsPage.razor.rz.scp.css */
+.back-link[b-xwtlytlsuo] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #1b4f99;
+}
+
+.back-link:focus-visible[b-xwtlytlsuo],
+.reveal:focus-visible[b-xwtlytlsuo],
+.grade:focus-visible[b-xwtlytlsuo],
+.retry:focus-visible[b-xwtlytlsuo] {
+    outline: 3px solid #1b6ec2;
+    outline-offset: 2px;
+}
+
+.notice[b-xwtlytlsuo] {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    background: #fff4d6;
+    color: #5c4300;
+}
+
+.card-progress[b-xwtlytlsuo] {
+    color: #4a5363;
+    font-size: 0.875rem;
+}
+
+/* Same "Italian café" palette as the dialogues: a cream card, a terracotta
+   prompt and the Italian answer in the learner's sage green. */
+.flashcard[b-xwtlytlsuo] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 12rem;
+    padding: 1.25rem;
+    border: 1px solid var(--cafe-border);
+    border-radius: 1rem;
+    background: var(--cafe-cream);
+    box-shadow: var(--cafe-shadow);
+    color: var(--cafe-ink);
+    text-align: center;
+}
+
+.prompt[b-xwtlytlsuo] {
+    margin: 0 0 0.75rem;
+    color: var(--cafe-terracotta-dark);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.front[b-xwtlytlsuo] {
+    margin: 0;
+    font-size: 1.375rem;
+    font-weight: 600;
+}
+
+.back[b-xwtlytlsuo] {
+    margin: 1rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px dashed var(--cafe-separator);
+    color: var(--cafe-sage-text);
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.reveal[b-xwtlytlsuo],
+.retry[b-xwtlytlsuo] {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 0.75rem;
+    background: var(--cafe-terracotta);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.reveal:hover[b-xwtlytlsuo],
+.retry:hover[b-xwtlytlsuo] {
+    background: var(--cafe-terracotta-dark);
+}
+
+.grades[b-xwtlytlsuo] {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.grade[b-xwtlytlsuo] {
+    min-height: 48px;
+    padding: 0 0.25rem;
+    border: 2px solid currentColor;
+    border-radius: 0.75rem;
+    background: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.grade:disabled[b-xwtlytlsuo] {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.grade-again[b-xwtlytlsuo] {
+    color: #a1251b;
+}
+
+.grade-hard[b-xwtlytlsuo] {
+    color: #8a5300;
+}
+
+.grade-good[b-xwtlytlsuo] {
+    color: #1f6b2c;
+}
+
+.grade-easy[b-xwtlytlsuo] {
+    color: #0b4f8a;
+}
+
+.done[b-xwtlytlsuo] {
+    padding: 1.25rem;
+    border: 1px solid var(--cafe-border);
+    border-radius: 1rem;
+    background: var(--cafe-cream);
+    text-align: center;
+}
+
+.streak[b-xwtlytlsuo] {
+    font-weight: 600;
+    color: #6b3a00;
+}
+/* _content/Shared.UI/Pages/Home.razor.rz.scp.css */
+.scenario-list[b-u61o7ufdq1] {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* "Italian café" palette, as on the dialogues, flashcards and practice pages:
+   each situation is a cream card with its icon on a white disc. */
+.scenario-card[b-u61o7ufdq1] {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 44px;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--cafe-border);
+    border-radius: 1rem;
+    background: var(--cafe-cream);
+    box-shadow: var(--cafe-shadow);
+    color: var(--cafe-ink);
+    text-decoration: none;
+}
+
+.scenario-card:hover[b-u61o7ufdq1] {
+    border-color: var(--cafe-terracotta);
+}
+
+/* Decorative arrow; the empty alt text keeps screen readers from announcing it. */
+.scenario-card[b-u61o7ufdq1]::after {
+    content: "›";
+    content: "›" / "";
+    margin-left: auto;
+    color: var(--cafe-terracotta);
+    font-size: 1.75rem;
+    line-height: 1;
+}
+
+.scenario-card:focus-visible[b-u61o7ufdq1] {
+    outline: 3px solid #1b6ec2;
+    outline-offset: 2px;
+}
+
+.scenario-icon[b-u61o7ufdq1] {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: var(--cafe-shadow-small);
+    font-size: 1.75rem;
+    line-height: 1;
+}
+
+.scenario-text[b-u61o7ufdq1] {
+    display: flex;
+    flex-direction: column;
+}
+
+.scenario-title[b-u61o7ufdq1] {
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+.scenario-meta[b-u61o7ufdq1] {
+    color: #4a5363;
+    font-size: 0.875rem;
+}
+
+.retry[b-u61o7ufdq1] {
+    min-height: 44px;
+    padding: 0 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    background: var(--cafe-terracotta);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.retry:hover[b-u61o7ufdq1] {
+    background: var(--cafe-terracotta-dark);
+}
+
+.retry:focus-visible[b-u61o7ufdq1] {
+    outline: 3px solid #1b6ec2;
+    outline-offset: 2px;
+}
+
+.streak[b-u61o7ufdq1] {
+    display: inline-block;
+    margin: 0 0 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    border: 1px solid var(--cafe-border);
+    background: var(--cafe-cream);
+    color: #6b3a00;
+    font-weight: 600;
+}
+
+/* Every phrase studied: a sage badge, the learner's colour (sage-text on sage is 5.99:1). */
+.completed[b-u61o7ufdq1] {
+    display: inline-block;
+    padding: 0 0.5rem;
+    border-radius: 999px;
+    background: var(--cafe-sage);
+    color: var(--cafe-sage-text);
+    font-weight: 600;
+}
+/* _content/Shared.UI/Pages/PracticePage.razor.rz.scp.css */
+/* Styles for the practice page and the exercise components it hosts (reached with ::deep). */
+
+.back-link[b-8i0e8j9c14] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #1b4f99;
+}
+
+.notice[b-8i0e8j9c14] {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    background: #fff4d6;
+    color: #5c4300;
+}
+
+.exercise-progress[b-8i0e8j9c14] {
+    color: #4a5363;
+    font-size: 0.875rem;
+}
+
+/* "Italian café" palette, as on the dialogues and flashcards: each exercise is a
+   cream card with a terracotta label; answers sit in white buttons on it. */
+.exercise[b-8i0e8j9c14] {
+    padding: 1rem 0.875rem 1.25rem;
+    border: 1px solid var(--cafe-border);
+    border-radius: 1rem;
+    background: var(--cafe-cream);
+    box-shadow: var(--cafe-shadow);
+    color: var(--cafe-ink);
+}
+
+.exercise-area[b-8i0e8j9c14]  h2 {
+    display: inline-block;
+    margin: 0 0 0.875rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: var(--cafe-terracotta);
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.exercise-area[b-8i0e8j9c14]  .prompt {
+    color: var(--cafe-terracotta-dark);
+    font-size: 0.9375rem;
+    font-weight: 600;
+}
+
+.exercise-area[b-8i0e8j9c14]  .hint {
+    color: #4a5363;
+    font-size: 0.9375rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .spoken,
+.exercise-area[b-8i0e8j9c14]  .front {
+    margin: 0.5rem 0;
+    font-size: 1.375rem;
+    font-weight: 600;
+}
+
+.exercise-area[b-8i0e8j9c14]  .audio {
+    width: 100%;
+}
+
+.exercise-area[b-8i0e8j9c14]  .options,
+.exercise-area[b-8i0e8j9c14]  .pair-column {
+    display: grid;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.exercise-area[b-8i0e8j9c14]  .option,
+.exercise-area[b-8i0e8j9c14]  .pair {
+    width: 100%;
+    min-height: 48px;
+    padding: 0.5rem 0.75rem;
+    border: 2px solid var(--cafe-border-strong);
+    border-radius: 0.75rem;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.exercise-area[b-8i0e8j9c14]  .option:disabled,
+.exercise-area[b-8i0e8j9c14]  .pair:disabled {
+    cursor: default;
+}
+
+.exercise-area[b-8i0e8j9c14]  .option-correct,
+.exercise-area[b-8i0e8j9c14]  .pair-matched {
+    border-color: #1f6b2c;
+    background: #eaf6ec;
+}
+
+.exercise-area[b-8i0e8j9c14]  .option-wrong {
+    border-color: #a1251b;
+    background: #fdecea;
+}
+
+.exercise-area[b-8i0e8j9c14]  .pair-selected {
+    border-color: var(--cafe-terracotta);
+    background: var(--cafe-terracotta-tint);
+}
+
+.exercise-area[b-8i0e8j9c14]  .pairs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .answer-form {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .answer-input {
+    min-height: 48px;
+    padding: 0 0.75rem;
+    border: 2px solid var(--cafe-border-strong);
+    border-radius: 0.75rem;
+    background: #fff;
+    font: inherit;
+    font-size: 1.125rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .check,
+.primary[b-8i0e8j9c14] {
+    min-height: 48px;
+    padding: 0 1rem;
+    border: none;
+    border-radius: 0.75rem;
+    background: var(--cafe-terracotta);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.exercise-area[b-8i0e8j9c14]  .check:enabled:hover,
+.primary:hover[b-8i0e8j9c14] {
+    background: var(--cafe-terracotta-dark);
+}
+
+.exercise-area[b-8i0e8j9c14]  .check:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.next[b-8i0e8j9c14] {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.exercise-area[b-8i0e8j9c14]  .feedback {
+    margin: 1rem 0 0;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+}
+
+.exercise-area[b-8i0e8j9c14]  .feedback-correct {
+    background: #eaf6ec;
+    color: #1f4d26;
+}
+
+.exercise-area[b-8i0e8j9c14]  .feedback-wrong {
+    background: #fdecea;
+    color: #7a1c14;
+}
+
+.exercise-area[b-8i0e8j9c14]  .solution {
+    display: block;
+    margin-top: 0.25rem;
+    font-weight: 400;
+}
+
+/* Same bubbles as the dialogues on the scenario page (white for staff/locals,
+   sage green for the learner), on the exercise's cream card. */
+.exercise-area[b-8i0e8j9c14]  .lines {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.exercise-area[b-8i0e8j9c14]  .line {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    max-width: 85%;
+    padding: 0.625rem 0.875rem;
+    border-radius: 1rem;
+    color: var(--cafe-ink);
+}
+
+.exercise-area[b-8i0e8j9c14]  .line-other {
+    align-self: flex-start;
+    border-bottom-left-radius: 0.25rem;
+    background: #fff;
+    box-shadow: var(--cafe-shadow-small);
+}
+
+.exercise-area[b-8i0e8j9c14]  .line-learner {
+    align-self: flex-end;
+    border-bottom-right-radius: 0.25rem;
+    background: var(--cafe-sage);
+    box-shadow: var(--cafe-shadow-learner);
+}
+
+.exercise-area[b-8i0e8j9c14]  .line-missing {
+    outline: 2px dashed var(--cafe-terracotta);
+    outline-offset: 2px;
+}
+
+.exercise-area[b-8i0e8j9c14]  .speaker {
+    color: #4a5363;
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.exercise-area[b-8i0e8j9c14]  .line-learner .speaker {
+    color: var(--cafe-sage-text);
+}
+
+.exercise-area[b-8i0e8j9c14]  .italian,
+.exercise-area[b-8i0e8j9c14]  .gap {
+    font-size: 1.0625rem;
+    font-weight: 600;
+}
+
+.exercise-area[b-8i0e8j9c14]  .translation {
+    color: #3b4452;
+    font-size: 0.9375rem;
+}
+
+.done[b-8i0e8j9c14] {
+    padding: 1.25rem;
+    border: 1px solid var(--cafe-border);
+    border-radius: 1rem;
+    background: var(--cafe-cream);
+    text-align: center;
+}
+
+.score[b-8i0e8j9c14],
+.streak[b-8i0e8j9c14] {
+    font-weight: 600;
+}
+
+.streak[b-8i0e8j9c14] {
+    color: #6b3a00;
+}
+
+.back-link:focus-visible[b-8i0e8j9c14],
+.primary:focus-visible[b-8i0e8j9c14],
+.exercise-area[b-8i0e8j9c14]  button:focus-visible,
+.exercise-area[b-8i0e8j9c14]  input:focus-visible {
+    outline: 3px solid #1b6ec2;
+    outline-offset: 2px;
+}
+/* _content/Shared.UI/Pages/ScenarioPage.razor.rz.scp.css */
+.back-link[b-ljehr8ylcp] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #1b4f99;
+}
+
+.back-link:focus-visible[b-ljehr8ylcp] {
+    outline: 3px solid #1b6ec2;
+    outline-offset: 2px;
+}
+
+/* Dialogues: "Italian café" look. Each dialogue is a cream card; staff/locals
+   speak in white bubbles on the left, the learner in sage-green bubbles on the
+   right. The flattened corner next to the speaker's side acts as the bubble tail. */
+.dialogue[b-ljehr8ylcp] {
+    margin-top: 1.5rem;
+    padding: 1rem 0.75rem 1.25rem;
+    border: 1px solid var(--cafe-border);
+    border-radius: 1rem;
+    background: var(--cafe-cream);
+}
+
+.dialogue h2[b-ljehr8ylcp] {
+    display: inline-block;
+    margin: 0 0 0.875rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: var(--cafe-terracotta);
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.lines[b-ljehr8ylcp] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.line[b-ljehr8ylcp] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    max-width: 85%;
+    padding: 0.625rem 0.875rem;
+    border-radius: 1rem;
+    color: var(--cafe-ink);
+}
+
+.line-other[b-ljehr8ylcp] {
+    align-self: flex-start;
+    border-bottom-left-radius: 0.25rem;
+    background: #fff;
+    box-shadow: var(--cafe-shadow-small);
+}
+
+.line-learner[b-ljehr8ylcp] {
+    align-self: flex-end;
+    border-bottom-right-radius: 0.25rem;
+    background: var(--cafe-sage);
+    box-shadow: var(--cafe-shadow-learner);
+}
+
+.speaker[b-ljehr8ylcp] {
+    color: #4a5363;
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.line-learner .speaker[b-ljehr8ylcp] {
+    color: var(--cafe-sage-text);
+}
+
+.italian[b-ljehr8ylcp] {
+    font-size: 1.0625rem;
+    font-weight: 600;
+}
+
+.translation[b-ljehr8ylcp] {
+    color: #3b4452;
+    font-size: 0.9375rem;
+}
+
+.retry[b-ljehr8ylcp] {
+    min-height: 44px;
+    padding: 0 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    background: var(--cafe-terracotta);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* Café palette: Flashcards is the main action (filled terracotta), Practice the
+   secondary one (cream with a terracotta border), both with the arrow used on
+   the home page's situation cards. */
+.retry:hover[b-ljehr8ylcp] {
+    background: var(--cafe-terracotta-dark);
+}
+
+.flashcards-link[b-ljehr8ylcp],
+.practice-link[b-ljehr8ylcp] {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.75rem 2.5rem 0.75rem 1rem;
+    border: 2px solid var(--cafe-terracotta);
+    border-radius: 1rem;
+    background: var(--cafe-terracotta);
+    box-shadow: var(--cafe-shadow);
+    color: #fff;
+    text-decoration: none;
+}
+
+.practice-link[b-ljehr8ylcp] {
+    margin-top: 0.5rem;
+    background: var(--cafe-cream);
+    color: var(--cafe-ink);
+}
+
+/* Decorative arrow; the empty alt text keeps screen readers from announcing it. */
+.flashcards-link[b-ljehr8ylcp]::after,
+.practice-link[b-ljehr8ylcp]::after {
+    content: "›";
+    content: "›" / "";
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    font-size: 1.75rem;
+    line-height: 1;
+    transform: translateY(-50%);
+}
+
+.practice-link[b-ljehr8ylcp]::after {
+    color: var(--cafe-terracotta);
+}
+
+.flashcards-link:hover[b-ljehr8ylcp] {
+    background: var(--cafe-terracotta-dark);
+    border-color: var(--cafe-terracotta-dark);
+}
+
+.practice-link:hover[b-ljehr8ylcp] {
+    background: var(--cafe-terracotta-tint);
+}
+
+.flashcards-link:focus-visible[b-ljehr8ylcp],
+.practice-link:focus-visible[b-ljehr8ylcp] {
+    outline: 3px solid #1b6ec2;
+    outline-offset: 2px;
+}
+
+.flashcards-label[b-ljehr8ylcp] {
+    font-weight: 600;
+    font-size: 1.0625rem;
+}
+
+.flashcards-meta[b-ljehr8ylcp] {
+    font-size: 0.875rem;
+}
+
+.practice-link .flashcards-meta[b-ljehr8ylcp] {
+    color: #4a5363;
+}

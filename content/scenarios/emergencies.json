@@ -1,0 +1,699 @@
+{
+  "$schema": "../schema.json",
+  "id": "emergencies",
+  "order": 10,
+  "level": "A1",
+  "icon": "🆘",
+  "title": {
+    "en": "Emergencies",
+    "de": "Notfälle"
+  },
+  "phrases": [
+    {
+      "id": "emergencies-centododici-qual-e-l-emergenza",
+      "italian": "Centododici, qual è l'emergenza?",
+      "translation": {
+        "en": "One-one-two, what's the emergency?",
+        "de": "Eins-eins-zwei, was ist der Notfall?"
+      },
+      "tags": [
+        "emergency-call"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-una-persona-e-svenuta",
+      "italian": "Una persona è svenuta per strada.",
+      "translation": {
+        "en": "Someone has fainted in the street.",
+        "de": "Jemand ist auf der Straße ohnmächtig geworden."
+      },
+      "tags": [
+        "emergency-call",
+        "health"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-dove-si-trova",
+      "italian": "Dove si trova?",
+      "translation": {
+        "en": "Where are you?",
+        "de": "Wo sind Sie?"
+      },
+      "tags": [
+        "emergency-call",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-in-via-roma-davanti-al-numero-dieci",
+      "italian": "In via Roma, davanti al numero dieci.",
+      "translation": {
+        "en": "On Via Roma, in front of number ten.",
+        "de": "In der Via Roma, vor Hausnummer zehn."
+      },
+      "tags": [
+        "emergency-call",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-respira",
+      "italian": "Respira?",
+      "translation": {
+        "en": "Is the person breathing?",
+        "de": "Atmet die Person?"
+      },
+      "tags": [
+        "emergency-call",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-si-ma-non-risponde",
+      "italian": "Sì, ma non risponde.",
+      "translation": {
+        "en": "Yes, but there's no response.",
+        "de": "Ja, aber sie reagiert nicht."
+      },
+      "tags": [
+        "emergency-call"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-l-ambulanza-sta-arrivando",
+      "italian": "Resti lì, l'ambulanza sta arrivando.",
+      "translation": {
+        "en": "Stay there, the ambulance is on its way.",
+        "de": "Bleiben Sie dort, der Krankenwagen ist unterwegs."
+      },
+      "tags": [
+        "emergency-call"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-al-ladro-mi-hanno-rubato-il-portafoglio",
+      "italian": "Al ladro! Mi hanno rubato il portafoglio!",
+      "translation": {
+        "en": "Stop, thief! My wallet's been stolen!",
+        "de": "Haltet den Dieb! Man hat mir den Geldbeutel gestohlen!"
+      },
+      "tags": [
+        "theft",
+        "shouts"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-e-scappato-da-quella-parte",
+      "italian": "È scappato da quella parte.",
+      "translation": {
+        "en": "He ran off that way.",
+        "de": "Er ist dort entlang weggelaufen."
+      },
+      "tags": [
+        "theft"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-deve-fare-la-denuncia",
+      "italian": "Deve fare la denuncia ai carabinieri.",
+      "translation": {
+        "en": "You have to report it to the carabinieri.",
+        "de": "Sie müssen bei den Carabinieri Anzeige erstatten."
+      },
+      "tags": [
+        "theft",
+        "police"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-dov-e-la-caserma-dei-carabinieri",
+      "italian": "Dov'è la caserma dei carabinieri?",
+      "translation": {
+        "en": "Where is the carabinieri station?",
+        "de": "Wo ist die Carabinieri-Wache?"
+      },
+      "tags": [
+        "police",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-vorrei-fare-una-denuncia",
+      "italian": "Vorrei fare una denuncia.",
+      "translation": {
+        "en": "I'd like to report something.",
+        "de": "Ich möchte eine Anzeige erstatten."
+      },
+      "tags": [
+        "police"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-ho-perso-il-passaporto",
+      "italian": "Ho perso il passaporto.",
+      "translation": {
+        "en": "I've lost my passport.",
+        "de": "Ich habe meinen Reisepass verloren."
+      },
+      "tags": [
+        "documents",
+        "police"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-dove-e-quando-l-ha-perso",
+      "italian": "Dove e quando l'ha perso?",
+      "translation": {
+        "en": "Where and when did you lose it?",
+        "de": "Wo und wann haben Sie ihn verloren?"
+      },
+      "tags": [
+        "police",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-ieri-sera-forse-sul-tram",
+      "italian": "Ieri sera, forse sul tram.",
+      "translation": {
+        "en": "Last night, maybe on the tram.",
+        "de": "Gestern Abend, vielleicht in der Straßenbahn."
+      },
+      "tags": [
+        "police"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-con-questa-va-al-consolato",
+      "italian": "Ecco la copia della denuncia. Con questa va al consolato.",
+      "translation": {
+        "en": "Here's a copy of the report. Take it to your consulate.",
+        "de": "Hier ist eine Kopie der Anzeige. Damit gehen Sie zum Konsulat."
+      },
+      "tags": [
+        "documents",
+        "police"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-provi-all-ufficio-oggetti-smarriti",
+      "italian": "Provi anche all'ufficio oggetti smarriti.",
+      "translation": {
+        "en": "Try the lost property office too.",
+        "de": "Versuchen Sie es auch beim Fundbüro."
+      },
+      "tags": [
+        "documents"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-mi-fa-molto-male-la-caviglia",
+      "italian": "Mi fa molto male la caviglia.",
+      "translation": {
+        "en": "My ankle hurts a lot.",
+        "de": "Mein Knöchel tut sehr weh."
+      },
+      "tags": [
+        "health"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-ha-la-tessera-sanitaria-europea",
+      "italian": "Ha la tessera sanitaria europea?",
+      "translation": {
+        "en": "Do you have a European health insurance card?",
+        "de": "Haben Sie die Europäische Krankenversicherungskarte?"
+      },
+      "tags": [
+        "health",
+        "documents",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-no-ho-un-assicurazione-di-viaggio",
+      "italian": "No, ho un'assicurazione di viaggio.",
+      "translation": {
+        "en": "No, I have travel insurance.",
+        "de": "Nein, ich habe eine Reiseversicherung."
+      },
+      "tags": [
+        "health",
+        "documents"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-le-do-un-codice-verde",
+      "italian": "Le do un codice verde: l'attesa può essere lunga.",
+      "translation": {
+        "en": "I'm giving you a green code: the wait may be long.",
+        "de": "Sie bekommen einen grünen Code: Die Wartezeit kann lang sein."
+      },
+      "tags": [
+        "health"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-quanto-devo-aspettare",
+      "italian": "Quanto devo aspettare, più o meno?",
+      "translation": {
+        "en": "Roughly how long do I have to wait?",
+        "de": "Wie lange muss ich ungefähr warten?"
+      },
+      "tags": [
+        "health",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-almeno-due-ore",
+      "italian": "Almeno due ore. I casi gravi passano prima.",
+      "translation": {
+        "en": "At least two hours. Serious cases go first.",
+        "de": "Mindestens zwei Stunden. Schwere Fälle kommen zuerst dran."
+      },
+      "tags": [
+        "health"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-ho-la-febbre-alta-da-ieri",
+      "italian": "Buongiorno, ho la febbre alta da ieri.",
+      "translation": {
+        "en": "Good morning, I've had a high fever since yesterday.",
+        "de": "Guten Tag, ich habe seit gestern hohes Fieber."
+      },
+      "tags": [
+        "health"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-non-serve-il-pronto-soccorso",
+      "italian": "Non è grave, non serve il pronto soccorso.",
+      "translation": {
+        "en": "It's not serious, you don't need the emergency department.",
+        "de": "Es ist nicht schlimm, Sie müssen nicht in die Notaufnahme."
+      },
+      "tags": [
+        "health"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-le-scrivo-una-ricetta",
+      "italian": "Le scrivo una ricetta. La visita costa venti euro.",
+      "translation": {
+        "en": "I'll write you a prescription. The visit costs twenty euros.",
+        "de": "Ich schreibe Ihnen ein Rezept. Die Untersuchung kostet zwanzig Euro."
+      },
+      "tags": [
+        "health",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-mi-puo-dare-una-ricevuta",
+      "italian": "Mi può dare una ricevuta per l'assicurazione?",
+      "translation": {
+        "en": "Could you give me a receipt for my insurance?",
+        "de": "Können Sie mir eine Quittung für die Versicherung geben?"
+      },
+      "tags": [
+        "health",
+        "documents",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-tutto-bene-sta-bene",
+      "italian": "Tutto bene? Sta bene?",
+      "translation": {
+        "en": "Is everything OK? Are you all right?",
+        "de": "Alles in Ordnung? Geht es Ihnen gut?"
+      },
+      "tags": [
+        "accident",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-si-nessuno-e-ferito",
+      "italian": "Sì, nessuno è ferito.",
+      "translation": {
+        "en": "Yes, nobody is hurt.",
+        "de": "Ja, niemand ist verletzt."
+      },
+      "tags": [
+        "accident"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-facciamo-la-constatazione-amichevole",
+      "italian": "Facciamo la constatazione amichevole?",
+      "translation": {
+        "en": "Shall we fill in the accident report form together?",
+        "de": "Füllen wir den Unfallbericht gemeinsam aus?"
+      },
+      "tags": [
+        "accident",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-e-un-auto-a-noleggio",
+      "italian": "È un'auto a noleggio.",
+      "translation": {
+        "en": "It's a rental car.",
+        "de": "Es ist ein Mietwagen."
+      },
+      "tags": [
+        "accident"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "emergencies-preferisco-chiamare-la-polizia",
+      "italian": "Preferisco chiamare la polizia locale.",
+      "translation": {
+        "en": "I'd rather call the local police.",
+        "de": "Ich rufe lieber die örtliche Polizei."
+      },
+      "tags": [
+        "accident",
+        "police"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Emergency operator",
+            "de": "Notrufzentrale"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-centododici-qual-e-l-emergenza"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-una-persona-e-svenuta"
+        },
+        {
+          "speaker": {
+            "en": "Emergency operator",
+            "de": "Notrufzentrale"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-dove-si-trova"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-in-via-roma-davanti-al-numero-dieci"
+        },
+        {
+          "speaker": {
+            "en": "Emergency operator",
+            "de": "Notrufzentrale"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-respira"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-si-ma-non-risponde"
+        },
+        {
+          "speaker": {
+            "en": "Emergency operator",
+            "de": "Notrufzentrale"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-l-ambulanza-sta-arrivando"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-al-ladro-mi-hanno-rubato-il-portafoglio"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-e-scappato-da-quella-parte"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-deve-fare-la-denuncia"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-dov-e-la-caserma-dei-carabinieri"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-vorrei-fare-una-denuncia"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-ho-perso-il-passaporto"
+        },
+        {
+          "speaker": {
+            "en": "Carabiniere",
+            "de": "Carabiniere"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-dove-e-quando-l-ha-perso"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-ieri-sera-forse-sul-tram"
+        },
+        {
+          "speaker": {
+            "en": "Carabiniere",
+            "de": "Carabiniere"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-con-questa-va-al-consolato"
+        },
+        {
+          "speaker": {
+            "en": "Carabiniere",
+            "de": "Carabiniere"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-provi-all-ufficio-oggetti-smarriti"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-mi-fa-molto-male-la-caviglia"
+        },
+        {
+          "speaker": {
+            "en": "Triage nurse",
+            "de": "Triage"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-ha-la-tessera-sanitaria-europea"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-no-ho-un-assicurazione-di-viaggio"
+        },
+        {
+          "speaker": {
+            "en": "Triage nurse",
+            "de": "Triage"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-le-do-un-codice-verde"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-quanto-devo-aspettare"
+        },
+        {
+          "speaker": {
+            "en": "Triage nurse",
+            "de": "Triage"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-almeno-due-ore"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-ho-la-febbre-alta-da-ieri"
+        },
+        {
+          "speaker": {
+            "en": "Doctor",
+            "de": "Arzt"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-non-serve-il-pronto-soccorso"
+        },
+        {
+          "speaker": {
+            "en": "Doctor",
+            "de": "Arzt"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-le-scrivo-una-ricetta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-mi-puo-dare-una-ricevuta"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Other driver",
+            "de": "Anderer Fahrer"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-tutto-bene-sta-bene"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-si-nessuno-e-ferito"
+        },
+        {
+          "speaker": {
+            "en": "Other driver",
+            "de": "Anderer Fahrer"
+          },
+          "isLearner": false,
+          "phraseId": "emergencies-facciamo-la-constatazione-amichevole"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-e-un-auto-a-noleggio"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "emergencies-preferisco-chiamare-la-polizia"
+        }
+      ]
+    }
+  ]
+}

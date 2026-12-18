@@ -1,0 +1,781 @@
+{
+  "$schema": "../schema.json",
+  "id": "pharmacy",
+  "order": 6,
+  "level": "A1",
+  "icon": "💊",
+  "title": {
+    "en": "At the pharmacy",
+    "de": "In der Apotheke"
+  },
+  "phrases": [
+    {
+      "id": "pharmacy-scusi-vendete-medicine",
+      "italian": "Scusi, vendete medicine?",
+      "translation": {
+        "en": "Excuse me, do you sell medicine?",
+        "de": "Entschuldigung, verkaufen Sie Medikamente?"
+      },
+      "tags": [
+        "asking",
+        "medicine"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-le-medicine-si-vendono-in-farmacia",
+      "italian": "No, le medicine si vendono in farmacia.",
+      "translation": {
+        "en": "No, medicine is sold at the pharmacy.",
+        "de": "Nein, Medikamente gibt es in der Apotheke."
+      },
+      "tags": [
+        "answers",
+        "medicine"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-c-e-una-farmacia-qui-vicino",
+      "italian": "C'è una farmacia qui vicino?",
+      "translation": {
+        "en": "Is there a pharmacy near here?",
+        "de": "Gibt es hier in der Nähe eine Apotheke?"
+      },
+      "tags": [
+        "asking",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-quella-con-la-croce-verde",
+      "italian": "Sì, quella con la croce verde, in fondo alla strada.",
+      "translation": {
+        "en": "Yes, the one with the green cross, at the end of the street.",
+        "de": "Ja, die mit dem grünen Kreuz, am Ende der Straße."
+      },
+      "tags": [
+        "answers",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-a-quest-ora-e-aperta-solo-la-farmacia-di-turno",
+      "italian": "A quest'ora è aperta solo la farmacia di turno.",
+      "translation": {
+        "en": "At this time, only the on-duty pharmacy is open.",
+        "de": "Um diese Zeit hat nur die Notdienst-Apotheke geöffnet."
+      },
+      "tags": [
+        "answers",
+        "opening-hours"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-l-elenco-e-sulla-porta",
+      "italian": "L'elenco è sulla porta.",
+      "translation": {
+        "en": "The list is on the door.",
+        "de": "Die Liste hängt an der Tür."
+      },
+      "tags": [
+        "answers",
+        "opening-hours"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-grazie-mille",
+      "italian": "Grazie mille!",
+      "translation": {
+        "en": "Thanks a lot!",
+        "de": "Vielen Dank!"
+      },
+      "tags": [
+        "courtesy"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-buongiorno-mi-dica",
+      "italian": "Buongiorno, mi dica.",
+      "translation": {
+        "en": "Good morning, how can I help you?",
+        "de": "Guten Tag, was darf es sein?"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-vorrei-qualcosa-per-il-mal-di-testa",
+      "italian": "Vorrei qualcosa per il mal di testa.",
+      "translation": {
+        "en": "I'd like something for a headache.",
+        "de": "Ich hätte gern etwas gegen Kopfschmerzen."
+      },
+      "tags": [
+        "asking",
+        "symptoms"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-avete-del-paracetamolo-o-dell-ibuprofene",
+      "italian": "Avete del paracetamolo o dell'ibuprofene?",
+      "translation": {
+        "en": "Do you have paracetamol or ibuprofen?",
+        "de": "Haben Sie Paracetamol oder Ibuprofen?"
+      },
+      "tags": [
+        "asking",
+        "medicine"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-ha-allergie-a-qualche-farmaco",
+      "italian": "Ha allergie a qualche farmaco?",
+      "translation": {
+        "en": "Are you allergic to any medicine?",
+        "de": "Sind Sie gegen ein Medikament allergisch?"
+      },
+      "tags": [
+        "questions",
+        "allergies"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-ho-un-allergia-alla-penicillina",
+      "italian": "Ho un'allergia alla penicillina.",
+      "translation": {
+        "en": "I have a penicillin allergy.",
+        "de": "Ich habe eine Penicillinallergie."
+      },
+      "tags": [
+        "allergies"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-ho-la-febbre-e-mal-di-gola",
+      "italian": "Ho la febbre e mal di gola.",
+      "translation": {
+        "en": "I have a fever and a sore throat.",
+        "de": "Ich habe Fieber und Halsschmerzen."
+      },
+      "tags": [
+        "symptoms"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-da-quando",
+      "italian": "Da quando?",
+      "translation": {
+        "en": "Since when?",
+        "de": "Seit wann?"
+      },
+      "tags": [
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-da-ieri",
+      "italian": "Da ieri.",
+      "translation": {
+        "en": "Since yesterday.",
+        "de": "Seit gestern."
+      },
+      "tags": [
+        "answers",
+        "time"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-ho-anche-la-tosse",
+      "italian": "Ho anche la tosse.",
+      "translation": {
+        "en": "I have a cough too.",
+        "de": "Ich habe auch Husten."
+      },
+      "tags": [
+        "symptoms"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-le-do-uno-sciroppo-per-la-tosse",
+      "italian": "Le do uno sciroppo per la tosse.",
+      "translation": {
+        "en": "I'll give you a cough syrup.",
+        "de": "Ich gebe Ihnen einen Hustensaft."
+      },
+      "tags": [
+        "answers",
+        "medicine"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-ho-preso-troppo-sole",
+      "italian": "Ho preso troppo sole.",
+      "translation": {
+        "en": "I got too much sun.",
+        "de": "Ich habe zu viel Sonne abbekommen."
+      },
+      "tags": [
+        "symptoms"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-avete-una-crema-per-le-scottature",
+      "italian": "Avete una crema per le scottature?",
+      "translation": {
+        "en": "Do you have a cream for sunburn?",
+        "de": "Haben Sie eine Creme gegen Sonnenbrand?"
+      },
+      "tags": [
+        "asking",
+        "medicine"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-la-metta-due-volte-al-giorno",
+      "italian": "La metta due volte al giorno.",
+      "translation": {
+        "en": "Put it on twice a day.",
+        "de": "Tragen Sie sie zweimal am Tag auf."
+      },
+      "tags": [
+        "dosage"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-ho-delle-vesciche-ai-piedi",
+      "italian": "Ho delle vesciche ai piedi.",
+      "translation": {
+        "en": "I have blisters on my feet.",
+        "de": "Ich habe Blasen an den Füßen."
+      },
+      "tags": [
+        "symptoms"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-avete-dei-cerotti",
+      "italian": "Avete dei cerotti?",
+      "translation": {
+        "en": "Do you have plasters?",
+        "de": "Haben Sie Pflaster?"
+      },
+      "tags": [
+        "asking",
+        "medicine"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-vorrei-un-antibiotico",
+      "italian": "Vorrei un antibiotico.",
+      "translation": {
+        "en": "I'd like an antibiotic.",
+        "de": "Ich hätte gern ein Antibiotikum."
+      },
+      "tags": [
+        "asking",
+        "medicine"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-per-questo-serve-la-ricetta",
+      "italian": "Per questo serve la ricetta.",
+      "translation": {
+        "en": "You need a prescription for this.",
+        "de": "Dafür brauchen Sie ein Rezept."
+      },
+      "tags": [
+        "answers",
+        "prescription"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-ho-una-ricetta-del-mio-medico",
+      "italian": "Ho una ricetta del mio medico.",
+      "translation": {
+        "en": "I have a prescription from my doctor.",
+        "de": "Ich habe ein Rezept von meinem Arzt."
+      },
+      "tags": [
+        "prescription"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-mi-dispiace-questa-ricetta-qui-non-vale",
+      "italian": "Mi dispiace, questa ricetta qui non vale.",
+      "translation": {
+        "en": "Sorry, this prescription isn't valid here.",
+        "de": "Tut mir leid, dieses Rezept gilt hier nicht."
+      },
+      "tags": [
+        "answers",
+        "prescription"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-deve-andare-da-un-medico",
+      "italian": "Deve andare da un medico.",
+      "translation": {
+        "en": "You need to see a doctor.",
+        "de": "Sie müssen zu einem Arzt gehen."
+      },
+      "tags": [
+        "answers",
+        "prescription"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-come-lo-prendo",
+      "italian": "Come lo prendo?",
+      "translation": {
+        "en": "How do I take it?",
+        "de": "Wie nehme ich es ein?"
+      },
+      "tags": [
+        "questions",
+        "dosage"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-una-compressa-ogni-otto-ore",
+      "italian": "Una compressa ogni otto ore.",
+      "translation": {
+        "en": "One tablet every eight hours.",
+        "de": "Eine Tablette alle acht Stunden."
+      },
+      "tags": [
+        "dosage"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-dopo-i-pasti",
+      "italian": "Dopo i pasti.",
+      "translation": {
+        "en": "After meals.",
+        "de": "Nach dem Essen."
+      },
+      "tags": [
+        "dosage"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-quanto-costa",
+      "italian": "Quanto costa?",
+      "translation": {
+        "en": "How much is it?",
+        "de": "Was kostet das?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-sono-otto-euro-e-cinquanta",
+      "italian": "Sono otto euro e cinquanta.",
+      "translation": {
+        "en": "That's eight euros fifty.",
+        "de": "Das macht acht Euro fünfzig."
+      },
+      "tags": [
+        "paying",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-le-serve-lo-scontrino-con-il-codice-fiscale",
+      "italian": "Le serve lo scontrino con il codice fiscale?",
+      "translation": {
+        "en": "Do you need the receipt with your tax code?",
+        "de": "Brauchen Sie den Kassenbon mit Ihrer Steuernummer?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-no-grazie-sono-turista",
+      "italian": "No, grazie, sono turista.",
+      "translation": {
+        "en": "No, thanks, I'm a tourist.",
+        "de": "Nein danke, ich bin nur zu Besuch."
+      },
+      "tags": [
+        "paying",
+        "answers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-ho-mal-di-pancia",
+      "italian": "Ho mal di pancia.",
+      "translation": {
+        "en": "I have a stomach ache.",
+        "de": "Ich habe Bauchschmerzen."
+      },
+      "tags": [
+        "symptoms"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "pharmacy-mi-fa-male-qui",
+      "italian": "Mi fa male qui.",
+      "translation": {
+        "en": "It hurts here.",
+        "de": "Es tut hier weh."
+      },
+      "tags": [
+        "symptoms"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-scusi-vendete-medicine"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-le-medicine-si-vendono-in-farmacia"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-c-e-una-farmacia-qui-vicino"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-quella-con-la-croce-verde"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-a-quest-ora-e-aperta-solo-la-farmacia-di-turno"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-l-elenco-e-sulla-porta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-grazie-mille"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-buongiorno-mi-dica"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-vorrei-qualcosa-per-il-mal-di-testa"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-avete-del-paracetamolo-o-dell-ibuprofene"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-ha-allergie-a-qualche-farmaco"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-ho-un-allergia-alla-penicillina"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-buongiorno-mi-dica"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-ho-la-febbre-e-mal-di-gola"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-da-quando"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-da-ieri"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-ho-anche-la-tosse"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-le-do-uno-sciroppo-per-la-tosse"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-ho-preso-troppo-sole"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-avete-una-crema-per-le-scottature"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-la-metta-due-volte-al-giorno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-ho-delle-vesciche-ai-piedi"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-avete-dei-cerotti"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-vorrei-un-antibiotico"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-per-questo-serve-la-ricetta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-ho-una-ricetta-del-mio-medico"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-mi-dispiace-questa-ricetta-qui-non-vale"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-deve-andare-da-un-medico"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-come-lo-prendo"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-una-compressa-ogni-otto-ore"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-dopo-i-pasti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-quanto-costa"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-sono-otto-euro-e-cinquanta"
+        },
+        {
+          "speaker": {
+            "en": "Pharmacist",
+            "de": "Apotheker"
+          },
+          "isLearner": false,
+          "phraseId": "pharmacy-le-serve-lo-scontrino-con-il-codice-fiscale"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-no-grazie-sono-turista"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "pharmacy-grazie-mille"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "$schema": "../schema.json",
+  "id": "museum",
+  "order": 7,
+  "level": "A1",
+  "icon": "🏛️",
+  "title": {
+    "en": "At the museum",
+    "de": "Im Museum"
+  },
+  "phrases": [
+    {
+      "id": "museum-buongiorno-un-biglietto-per-oggi",
+      "italian": "Buongiorno, un biglietto per oggi, per favore.",
+      "translation": {
+        "en": "Good morning, a ticket for today, please.",
+        "de": "Guten Tag, eine Karte für heute, bitte."
+      },
+      "tags": [
+        "tickets",
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-per-oggi-e-tutto-esaurito",
+      "italian": "Mi dispiace, per oggi è tutto esaurito.",
+      "translation": {
+        "en": "I'm sorry, today is completely sold out.",
+        "de": "Tut mir leid, für heute ist alles ausverkauft."
+      },
+      "tags": [
+        "tickets",
+        "booking"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-bisogna-prenotare-online",
+      "italian": "Bisogna prenotare online e scegliere l'orario d'ingresso.",
+      "translation": {
+        "en": "You have to book online and choose an entry time.",
+        "de": "Man muss online reservieren und eine Einlasszeit wählen."
+      },
+      "tags": [
+        "booking",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-c-e-posto-per-domani-mattina",
+      "italian": "C'è posto per domani mattina?",
+      "translation": {
+        "en": "Is there space tomorrow morning?",
+        "de": "Gibt es morgen Vormittag noch Plätze?"
+      },
+      "tags": [
+        "booking",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-si-alle-dieci-e-un-quarto",
+      "italian": "Sì, alle dieci e un quarto. Va bene?",
+      "translation": {
+        "en": "Yes, at a quarter past ten. Is that OK?",
+        "de": "Ja, um Viertel nach zehn. Passt das?"
+      },
+      "tags": [
+        "booking",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-perfetto-lo-prendo",
+      "italian": "Perfetto, lo prendo.",
+      "translation": {
+        "en": "Perfect, I'll take it.",
+        "de": "Perfekt, das nehme ich."
+      },
+      "tags": [
+        "booking"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-venga-un-quarto-d-ora-prima",
+      "italian": "Venga un quarto d'ora prima dell'orario.",
+      "translation": {
+        "en": "Come a quarter of an hour before your time.",
+        "de": "Kommen Sie eine Viertelstunde vor Ihrer Uhrzeit."
+      },
+      "tags": [
+        "booking",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-ho-una-prenotazione-a-nome-rossi",
+      "italian": "Ho una prenotazione a nome Rossi.",
+      "translation": {
+        "en": "I have a booking under the name Rossi.",
+        "de": "Ich habe eine Reservierung auf den Namen Rossi."
+      },
+      "tags": [
+        "booking"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-interi-o-ridotti",
+      "italian": "Interi o ridotti?",
+      "translation": {
+        "en": "Full price or reduced?",
+        "de": "Normalpreis oder ermäßigt?"
+      },
+      "tags": [
+        "tickets",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-ci-sono-riduzioni-per-studenti",
+      "italian": "Ci sono riduzioni per studenti?",
+      "translation": {
+        "en": "Are there reductions for students?",
+        "de": "Gibt es Ermäßigungen für Studenten?"
+      },
+      "tags": [
+        "prices",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-il-ridotto-e-solo-per-i-cittadini-europei",
+      "italian": "Il ridotto è solo per i cittadini europei dai diciotto ai venticinque anni.",
+      "translation": {
+        "en": "The reduced ticket is only for EU citizens aged eighteen to twenty-five.",
+        "de": "Die Ermäßigung gilt nur für EU-Bürger von achtzehn bis fünfundzwanzig Jahren."
+      },
+      "tags": [
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-mi-serve-un-documento",
+      "italian": "Mi serve un documento.",
+      "translation": {
+        "en": "I need an ID.",
+        "de": "Ich brauche einen Ausweis."
+      },
+      "tags": [
+        "prices",
+        "documents"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-ecco-il-passaporto",
+      "italian": "Ecco il passaporto.",
+      "translation": {
+        "en": "Here's the passport.",
+        "de": "Hier ist der Reisepass."
+      },
+      "tags": [
+        "documents"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-sotto-i-diciotto-anni-l-ingresso-e-gratuito",
+      "italian": "Sotto i diciotto anni l'ingresso è gratuito.",
+      "translation": {
+        "en": "Under eighteen, entry is free.",
+        "de": "Unter achtzehn ist der Eintritt frei."
+      },
+      "tags": [
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-a-che-ora-chiude-il-museo",
+      "italian": "A che ora chiude il museo?",
+      "translation": {
+        "en": "What time does the museum close?",
+        "de": "Wann schließt das Museum?"
+      },
+      "tags": [
+        "times",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-l-ultimo-ingresso-e-alle-diciotto",
+      "italian": "Alle diciannove, ma l'ultimo ingresso è alle diciotto.",
+      "translation": {
+        "en": "At seven p.m., but last entry is at six.",
+        "de": "Um neunzehn Uhr, aber letzter Einlass ist um achtzehn Uhr."
+      },
+      "tags": [
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-il-museo-e-aperto-il-lunedi",
+      "italian": "Il museo è aperto il lunedì?",
+      "translation": {
+        "en": "Is the museum open on Mondays?",
+        "de": "Hat das Museum montags geöffnet?"
+      },
+      "tags": [
+        "times",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-no-il-lunedi-e-chiuso",
+      "italian": "No, il lunedì è chiuso.",
+      "translation": {
+        "en": "No, it's closed on Mondays.",
+        "de": "Nein, montags ist geschlossen."
+      },
+      "tags": [
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-la-prima-domenica-del-mese-l-ingresso-e-gratuito",
+      "italian": "La prima domenica del mese l'ingresso è gratuito.",
+      "translation": {
+        "en": "On the first Sunday of the month, entry is free.",
+        "de": "Am ersten Sonntag im Monat ist der Eintritt frei."
+      },
+      "tags": [
+        "prices",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-pero-c-e-molta-fila",
+      "italian": "Però c'è molta fila.",
+      "translation": {
+        "en": "But there's a long queue.",
+        "de": "Aber es gibt eine lange Schlange."
+      },
+      "tags": [
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-lo-zaino-va-lasciato-al-guardaroba",
+      "italian": "Lo zaino va lasciato al guardaroba.",
+      "translation": {
+        "en": "Your backpack has to be left in the cloakroom.",
+        "de": "Den Rucksack müssen Sie an der Garderobe abgeben."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-dov-e-il-guardaroba",
+      "italian": "Dov'è il guardaroba?",
+      "translation": {
+        "en": "Where is the cloakroom?",
+        "de": "Wo ist die Garderobe?"
+      },
+      "tags": [
+        "directions",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-li-a-destra-e-gratuito",
+      "italian": "Lì a destra. È gratuito.",
+      "translation": {
+        "en": "Over there on the right. It's free.",
+        "de": "Dort rechts. Sie ist kostenlos."
+      },
+      "tags": [
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-si-possono-fare-foto",
+      "italian": "Si possono fare foto?",
+      "translation": {
+        "en": "Can you take photos?",
+        "de": "Darf man fotografieren?"
+      },
+      "tags": [
+        "rules",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-si-ma-senza-flash",
+      "italian": "Sì, ma senza flash.",
+      "translation": {
+        "en": "Yes, but without flash.",
+        "de": "Ja, aber ohne Blitz."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-per-favore-non-tocchi-le-opere",
+      "italian": "Per favore, non tocchi le opere.",
+      "translation": {
+        "en": "Please don't touch the artworks.",
+        "de": "Bitte berühren Sie die Kunstwerke nicht."
+      },
+      "tags": [
+        "rules"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-avete-l-audioguida-in-inglese",
+      "italian": "Avete l'audioguida in inglese?",
+      "translation": {
+        "en": "Do you have the audio guide in English?",
+        "de": "Haben Sie den Audioguide auf Englisch?"
+      },
+      "tags": [
+        "guides",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-ci-vuole-un-documento-come-garanzia",
+      "italian": "Sì, ma ci vuole un documento come garanzia.",
+      "translation": {
+        "en": "Yes, but you have to leave an ID as a deposit.",
+        "de": "Ja, aber Sie müssen einen Ausweis als Pfand hinterlegen."
+      },
+      "tags": [
+        "guides",
+        "documents"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-a-che-ora-c-e-la-prossima-visita-guidata",
+      "italian": "A che ora c'è la prossima visita guidata?",
+      "translation": {
+        "en": "What time is the next guided tour?",
+        "de": "Wann ist die nächste Führung?"
+      },
+      "tags": [
+        "guides",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-alle-undici-in-inglese-il-ritrovo-e-qui",
+      "italian": "Alle undici, in inglese. Il ritrovo è qui.",
+      "translation": {
+        "en": "At eleven, in English. The meeting point is here.",
+        "de": "Um elf, auf Englisch. Treffpunkt ist hier."
+      },
+      "tags": [
+        "guides",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-scusi-dov-e-la-sala-di-caravaggio",
+      "italian": "Scusi, dov'è la sala di Caravaggio?",
+      "translation": {
+        "en": "Excuse me, where is the Caravaggio room?",
+        "de": "Entschuldigung, wo ist der Caravaggio-Saal?"
+      },
+      "tags": [
+        "directions",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-al-secondo-piano",
+      "italian": "Al secondo piano.",
+      "translation": {
+        "en": "On the second floor.",
+        "de": "Im zweiten Stock."
+      },
+      "tags": [
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-il-percorso-e-a-senso-unico",
+      "italian": "Il percorso è a senso unico: non si può tornare indietro.",
+      "translation": {
+        "en": "The route is one-way: you can't go back.",
+        "de": "Der Rundgang ist eine Einbahnstraße: Man kann nicht zurückgehen."
+      },
+      "tags": [
+        "directions",
+        "rules"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-dove-sono-i-bagni",
+      "italian": "Dove sono i bagni?",
+      "translation": {
+        "en": "Where are the toilets?",
+        "de": "Wo sind die Toiletten?"
+      },
+      "tags": [
+        "directions",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-vicino-al-bookshop-prima-dell-uscita",
+      "italian": "Vicino al bookshop, prima dell'uscita.",
+      "translation": {
+        "en": "Near the bookshop, before the exit.",
+        "de": "Beim Museumsshop, vor dem Ausgang."
+      },
+      "tags": [
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-mi-dispiace-cosi-non-puo-entrare",
+      "italian": "Mi dispiace, così non può entrare.",
+      "translation": {
+        "en": "I'm sorry, you can't come in like that.",
+        "de": "Tut mir leid, so können Sie nicht hinein."
+      },
+      "tags": [
+        "rules",
+        "dress-code"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-scusi-qual-e-il-problema",
+      "italian": "Scusi, qual è il problema?",
+      "translation": {
+        "en": "Sorry, what's the problem?",
+        "de": "Entschuldigung, was ist das Problem?"
+      },
+      "tags": [
+        "questions",
+        "dress-code"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-spalle-e-ginocchia-devono-essere-coperte",
+      "italian": "Spalle e ginocchia devono essere coperte.",
+      "translation": {
+        "en": "Shoulders and knees must be covered.",
+        "de": "Schultern und Knie müssen bedeckt sein."
+      },
+      "tags": [
+        "rules",
+        "dress-code"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-va-bene-con-una-sciarpa",
+      "italian": "Va bene con una sciarpa?",
+      "translation": {
+        "en": "Is it OK with a scarf?",
+        "de": "Geht es mit einem Schal?"
+      },
+      "tags": [
+        "questions",
+        "dress-code"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "museum-si-cosi-va-bene",
+      "italian": "Sì, così va bene.",
+      "translation": {
+        "en": "Yes, like that it's fine.",
+        "de": "Ja, so ist es in Ordnung."
+      },
+      "tags": [
+        "dress-code"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-buongiorno-un-biglietto-per-oggi"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-per-oggi-e-tutto-esaurito"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-bisogna-prenotare-online"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-c-e-posto-per-domani-mattina"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-si-alle-dieci-e-un-quarto"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-perfetto-lo-prendo"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-venga-un-quarto-d-ora-prima"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-ho-una-prenotazione-a-nome-rossi"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-interi-o-ridotti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-ci-sono-riduzioni-per-studenti"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-il-ridotto-e-solo-per-i-cittadini-europei"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-mi-serve-un-documento"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-ecco-il-passaporto"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-sotto-i-diciotto-anni-l-ingresso-e-gratuito"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-a-che-ora-chiude-il-museo"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-l-ultimo-ingresso-e-alle-diciotto"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-il-museo-e-aperto-il-lunedi"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-no-il-lunedi-e-chiuso"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-la-prima-domenica-del-mese-l-ingresso-e-gratuito"
+        },
+        {
+          "speaker": {
+            "en": "Ticket office",
+            "de": "Kasse"
+          },
+          "isLearner": false,
+          "phraseId": "museum-pero-c-e-molta-fila"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Attendant",
+            "de": "Aufsicht"
+          },
+          "isLearner": false,
+          "phraseId": "museum-lo-zaino-va-lasciato-al-guardaroba"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-dov-e-il-guardaroba"
+        },
+        {
+          "speaker": {
+            "en": "Attendant",
+            "de": "Aufsicht"
+          },
+          "isLearner": false,
+          "phraseId": "museum-li-a-destra-e-gratuito"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-si-possono-fare-foto"
+        },
+        {
+          "speaker": {
+            "en": "Attendant",
+            "de": "Aufsicht"
+          },
+          "isLearner": false,
+          "phraseId": "museum-si-ma-senza-flash"
+        },
+        {
+          "speaker": {
+            "en": "Attendant",
+            "de": "Aufsicht"
+          },
+          "isLearner": false,
+          "phraseId": "museum-per-favore-non-tocchi-le-opere"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-avete-l-audioguida-in-inglese"
+        },
+        {
+          "speaker": {
+            "en": "Information desk",
+            "de": "Information"
+          },
+          "isLearner": false,
+          "phraseId": "museum-ci-vuole-un-documento-come-garanzia"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-a-che-ora-c-e-la-prossima-visita-guidata"
+        },
+        {
+          "speaker": {
+            "en": "Information desk",
+            "de": "Information"
+          },
+          "isLearner": false,
+          "phraseId": "museum-alle-undici-in-inglese-il-ritrovo-e-qui"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-scusi-dov-e-la-sala-di-caravaggio"
+        },
+        {
+          "speaker": {
+            "en": "Information desk",
+            "de": "Information"
+          },
+          "isLearner": false,
+          "phraseId": "museum-al-secondo-piano"
+        },
+        {
+          "speaker": {
+            "en": "Information desk",
+            "de": "Information"
+          },
+          "isLearner": false,
+          "phraseId": "museum-il-percorso-e-a-senso-unico"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-dove-sono-i-bagni"
+        },
+        {
+          "speaker": {
+            "en": "Information desk",
+            "de": "Information"
+          },
+          "isLearner": false,
+          "phraseId": "museum-vicino-al-bookshop-prima-dell-uscita"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Attendant",
+            "de": "Aufsicht"
+          },
+          "isLearner": false,
+          "phraseId": "museum-mi-dispiace-cosi-non-puo-entrare"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-scusi-qual-e-il-problema"
+        },
+        {
+          "speaker": {
+            "en": "Attendant",
+            "de": "Aufsicht"
+          },
+          "isLearner": false,
+          "phraseId": "museum-spalle-e-ginocchia-devono-essere-coperte"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "museum-va-bene-con-una-sciarpa"
+        },
+        {
+          "speaker": {
+            "en": "Attendant",
+            "de": "Aufsicht"
+          },
+          "isLearner": false,
+          "phraseId": "museum-si-cosi-va-bene"
+        }
+      ]
+    }
+  ]
+}

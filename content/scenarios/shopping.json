@@ -1,0 +1,714 @@
+{
+  "$schema": "../schema.json",
+  "id": "shopping",
+  "order": 9,
+  "level": "A1",
+  "icon": "🛍️",
+  "title": {
+    "en": "Shopping",
+    "de": "Beim Einkaufen"
+  },
+  "phrases": [
+    {
+      "id": "shopping-posso-aiutarla",
+      "italian": "Buongiorno, posso aiutarla?",
+      "translation": {
+        "en": "Good morning, can I help you?",
+        "de": "Guten Tag, kann ich Ihnen helfen?"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-do-solo-un-occhiata",
+      "italian": "Grazie, do solo un'occhiata.",
+      "translation": {
+        "en": "Thanks, I'm just looking.",
+        "de": "Danke, ich schaue mich nur um."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-a-che-ora-chiudete",
+      "italian": "Scusi, a che ora chiudete?",
+      "translation": {
+        "en": "Excuse me, what time do you close?",
+        "de": "Entschuldigung, wann schließen Sie?"
+      },
+      "tags": [
+        "opening-hours",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-alle-sette-e-mezza",
+      "italian": "Alle sette e mezza. Ma dall'una alle quattro siamo chiusi.",
+      "translation": {
+        "en": "At half past seven. But we're closed from one to four.",
+        "de": "Um halb acht. Aber von eins bis vier haben wir geschlossen."
+      },
+      "tags": [
+        "opening-hours"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-la-domenica-siamo-chiusi",
+      "italian": "E la domenica siamo chiusi.",
+      "translation": {
+        "en": "And we're closed on Sundays.",
+        "de": "Und sonntags haben wir zu."
+      },
+      "tags": [
+        "opening-hours"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-posso-provare-questo-maglione",
+      "italian": "Posso provare questo maglione?",
+      "translation": {
+        "en": "Can I try on this jumper?",
+        "de": "Kann ich diesen Pullover anprobieren?"
+      },
+      "tags": [
+        "clothes",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-che-taglia-porta",
+      "italian": "Certo. Che taglia porta?",
+      "translation": {
+        "en": "Of course. What size are you?",
+        "de": "Natürlich. Welche Größe tragen Sie?"
+      },
+      "tags": [
+        "clothes",
+        "sizes"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-non-conosco-le-taglie-italiane",
+      "italian": "Non conosco le taglie italiane.",
+      "translation": {
+        "en": "I don't know Italian sizes.",
+        "de": "Ich kenne die italienischen Größen nicht."
+      },
+      "tags": [
+        "sizes"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-provi-la-quarantadue",
+      "italian": "Allora provi la quarantadue. Il camerino è lì.",
+      "translation": {
+        "en": "Then try a forty-two. The fitting room is over there.",
+        "de": "Dann probieren Sie die Zweiundvierzig. Die Umkleide ist dort."
+      },
+      "tags": [
+        "sizes",
+        "clothes"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-e-un-po-stretto",
+      "italian": "È un po' stretto. Ce l'ha più grande?",
+      "translation": {
+        "en": "It's a bit tight. Do you have it in a bigger size?",
+        "de": "Er ist etwas eng. Haben Sie ihn eine Nummer größer?"
+      },
+      "tags": [
+        "sizes",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-ecco-la-quarantaquattro",
+      "italian": "Sì, ecco la quarantaquattro.",
+      "translation": {
+        "en": "Yes, here's the forty-four.",
+        "de": "Ja, hier ist die Vierundvierzig."
+      },
+      "tags": [
+        "sizes"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-ce-l-ha-anche-in-blu",
+      "italian": "Ce l'ha anche in blu?",
+      "translation": {
+        "en": "Do you have it in blue too?",
+        "de": "Haben Sie ihn auch in Blau?"
+      },
+      "tags": [
+        "clothes",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-in-blu-e-finito",
+      "italian": "In blu è finito, mi dispiace.",
+      "translation": {
+        "en": "It's sold out in blue, I'm sorry.",
+        "de": "In Blau ist er ausverkauft, tut mir leid."
+      },
+      "tags": [
+        "clothes"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-e-in-saldo",
+      "italian": "È in saldo?",
+      "translation": {
+        "en": "Is it on sale?",
+        "de": "Ist das reduziert?"
+      },
+      "tags": [
+        "prices",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-no-i-saldi-cominciano-a-luglio",
+      "italian": "No, i saldi cominciano a luglio.",
+      "translation": {
+        "en": "No, the sales start in July.",
+        "de": "Nein, der Schlussverkauf beginnt im Juli."
+      },
+      "tags": [
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-posso-pagare-con-la-carta",
+      "italian": "Posso pagare con la carta?",
+      "translation": {
+        "en": "Can I pay by card?",
+        "de": "Kann ich mit Karte zahlen?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-ecco-lo-scontrino-lo-tenga",
+      "italian": "Certo. Ecco lo scontrino: lo tenga, se vuole cambiare qualcosa.",
+      "translation": {
+        "en": "Of course. Here's the receipt: keep it in case you want to exchange something.",
+        "de": "Natürlich. Hier ist der Kassenbon: Heben Sie ihn auf, falls Sie etwas umtauschen möchten."
+      },
+      "tags": [
+        "paying",
+        "returns"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-quanto-costa-questa-tazza",
+      "italian": "Quanto costa questa tazza?",
+      "translation": {
+        "en": "How much is this mug?",
+        "de": "Was kostet diese Tasse?"
+      },
+      "tags": [
+        "souvenirs",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-dodici-euro-due-venti",
+      "italian": "Dodici euro. Due, venti euro.",
+      "translation": {
+        "en": "Twelve euros. Two for twenty.",
+        "de": "Zwölf Euro. Zwei für zwanzig."
+      },
+      "tags": [
+        "souvenirs",
+        "prices"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-allora-ne-prendo-due",
+      "italian": "Allora ne prendo due.",
+      "translation": {
+        "en": "Then I'll take two.",
+        "de": "Dann nehme ich zwei."
+      },
+      "tags": [
+        "souvenirs"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-mi-puo-fare-un-pacchetto-regalo",
+      "italian": "Mi può fare un pacchetto regalo?",
+      "translation": {
+        "en": "Could you gift-wrap it for me?",
+        "de": "Können Sie es mir als Geschenk einpacken?"
+      },
+      "tags": [
+        "souvenirs",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-ha-spiccioli",
+      "italian": "Certo. Ha spiccioli? Non ho resto.",
+      "translation": {
+        "en": "Of course. Do you have small change? I have no change.",
+        "de": "Natürlich. Haben Sie Kleingeld? Ich kann nicht wechseln."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-ho-solo-una-banconota-da-cinquanta",
+      "italian": "Ho solo una banconota da cinquanta.",
+      "translation": {
+        "en": "I only have a fifty-euro note.",
+        "de": "Ich habe nur einen Fünfzigeuroschein."
+      },
+      "tags": [
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-vorrei-restituire-questa-maglietta",
+      "italian": "Vorrei restituire questa maglietta. È troppo piccola.",
+      "translation": {
+        "en": "I'd like to return this T-shirt. It's too small.",
+        "de": "Ich möchte dieses T-Shirt zurückgeben. Es ist zu klein."
+      },
+      "tags": [
+        "returns"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-ha-lo-scontrino",
+      "italian": "Ha lo scontrino?",
+      "translation": {
+        "en": "Do you have the receipt?",
+        "de": "Haben Sie den Kassenbon?"
+      },
+      "tags": [
+        "returns",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-si-eccolo",
+      "italian": "Sì, eccolo.",
+      "translation": {
+        "en": "Yes, here it is.",
+        "de": "Ja, hier ist er."
+      },
+      "tags": [
+        "returns"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-non-facciamo-rimborsi",
+      "italian": "Non facciamo rimborsi, ma può cambiarla.",
+      "translation": {
+        "en": "We don't give refunds, but you can exchange it.",
+        "de": "Wir erstatten kein Geld, aber Sie können es umtauschen."
+      },
+      "tags": [
+        "returns"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-oppure-le-faccio-un-buono",
+      "italian": "Oppure le faccio un buono.",
+      "translation": {
+        "en": "Or I can give you a voucher.",
+        "de": "Oder ich stelle Ihnen einen Gutschein aus."
+      },
+      "tags": [
+        "returns"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-abito-fuori-dall-unione-europea",
+      "italian": "Abito fuori dall'Unione europea.",
+      "translation": {
+        "en": "I live outside the European Union.",
+        "de": "Ich wohne außerhalb der Europäischen Union."
+      },
+      "tags": [
+        "tax-free"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-posso-avere-il-tax-free",
+      "italian": "Posso avere il tax free?",
+      "translation": {
+        "en": "Can I get a tax-free refund?",
+        "de": "Kann ich die Mehrwertsteuer zurückbekommen?"
+      },
+      "tags": [
+        "tax-free",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-si-sopra-i-settanta-euro",
+      "italian": "Sì, sopra i settanta euro. Mi serve il passaporto.",
+      "translation": {
+        "en": "Yes, over seventy euros. I need your passport.",
+        "de": "Ja, ab siebzig Euro. Ich brauche Ihren Reisepass."
+      },
+      "tags": [
+        "tax-free",
+        "documents"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-faccia-timbrare-il-modulo",
+      "italian": "Faccia timbrare il modulo in aeroporto, prima del check-in.",
+      "translation": {
+        "en": "Have the form stamped at the airport, before check-in.",
+        "de": "Lassen Sie das Formular am Flughafen abstempeln, vor dem Check-in."
+      },
+      "tags": [
+        "tax-free"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "shopping-grazie-molto-gentile",
+      "italian": "Grazie, molto gentile.",
+      "translation": {
+        "en": "Thank you, that's very kind.",
+        "de": "Danke, sehr freundlich."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-posso-aiutarla"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-do-solo-un-occhiata"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-a-che-ora-chiudete"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-alle-sette-e-mezza"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-la-domenica-siamo-chiusi"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-posso-provare-questo-maglione"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-che-taglia-porta"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-non-conosco-le-taglie-italiane"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-provi-la-quarantadue"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-e-un-po-stretto"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-ecco-la-quarantaquattro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-ce-l-ha-anche-in-blu"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-in-blu-e-finito"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-e-in-saldo"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-no-i-saldi-cominciano-a-luglio"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-posso-pagare-con-la-carta"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-ecco-lo-scontrino-lo-tenga"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-quanto-costa-questa-tazza"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-dodici-euro-due-venti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-allora-ne-prendo-due"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-mi-puo-fare-un-pacchetto-regalo"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-ha-spiccioli"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-ho-solo-una-banconota-da-cinquanta"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-vorrei-restituire-questa-maglietta"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-ha-lo-scontrino"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-si-eccolo"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-non-facciamo-rimborsi"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-oppure-le-faccio-un-buono"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-abito-fuori-dall-unione-europea"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-posso-avere-il-tax-free"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-si-sopra-i-settanta-euro"
+        },
+        {
+          "speaker": {
+            "en": "Shop assistant",
+            "de": "Verkäufer"
+          },
+          "isLearner": false,
+          "phraseId": "shopping-faccia-timbrare-il-modulo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "shopping-grazie-molto-gentile"
+        }
+      ]
+    }
+  ]
+}

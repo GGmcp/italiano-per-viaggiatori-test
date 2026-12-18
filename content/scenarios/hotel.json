@@ -1,0 +1,827 @@
+{
+  "$schema": "../schema.json",
+  "id": "hotel",
+  "order": 4,
+  "level": "A1",
+  "icon": "🏨",
+  "title": {
+    "en": "At the hotel",
+    "de": "Im Hotel"
+  },
+  "phrases": [
+    {
+      "id": "hotel-buonasera",
+      "italian": "Buonasera!",
+      "translation": {
+        "en": "Good evening!",
+        "de": "Guten Abend!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-ho-una-prenotazione-a-nome-rossi",
+      "italian": "Ho una prenotazione a nome Rossi.",
+      "translation": {
+        "en": "I have a booking in the name of Rossi.",
+        "de": "Ich habe eine Reservierung auf den Namen Rossi."
+      },
+      "tags": [
+        "check-in"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-per-quante-notti",
+      "italian": "Per quante notti?",
+      "translation": {
+        "en": "For how many nights?",
+        "de": "Für wie viele Nächte?"
+      },
+      "tags": [
+        "staff",
+        "check-in"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-per-tre-notti",
+      "italian": "Per tre notti.",
+      "translation": {
+        "en": "For three nights.",
+        "de": "Für drei Nächte."
+      },
+      "tags": [
+        "check-in",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-posso-vedere-il-passaporto-per-favore",
+      "italian": "Posso vedere il passaporto, per favore?",
+      "translation": {
+        "en": "May I see your passport, please?",
+        "de": "Darf ich bitte Ihren Reisepass sehen?"
+      },
+      "tags": [
+        "staff",
+        "check-in"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-ecco-il-passaporto",
+      "italian": "Ecco il passaporto.",
+      "translation": {
+        "en": "Here's my passport.",
+        "de": "Hier ist mein Reisepass."
+      },
+      "tags": [
+        "check-in"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-la-sua-camera-e-la-numero-ventidue",
+      "italian": "La sua camera è la numero ventidue.",
+      "translation": {
+        "en": "Your room is number twenty-two.",
+        "de": "Ihr Zimmer ist Nummer zweiundzwanzig."
+      },
+      "tags": [
+        "staff",
+        "check-in",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-ecco-la-chiave",
+      "italian": "Ecco la chiave.",
+      "translation": {
+        "en": "Here's your key.",
+        "de": "Hier ist Ihr Schlüssel."
+      },
+      "tags": [
+        "staff",
+        "check-in"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-grazie",
+      "italian": "Grazie.",
+      "translation": {
+        "en": "Thank you.",
+        "de": "Danke."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-a-che-ora-e-la-colazione",
+      "italian": "A che ora è la colazione?",
+      "translation": {
+        "en": "What time is breakfast?",
+        "de": "Wann gibt es Frühstück?"
+      },
+      "tags": [
+        "questions",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-dalle-sette-alle-dieci",
+      "italian": "Dalle sette alle dieci.",
+      "translation": {
+        "en": "From seven to ten.",
+        "de": "Von sieben bis zehn."
+      },
+      "tags": [
+        "staff",
+        "times",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-qual-e-la-password-del-wi-fi",
+      "italian": "Qual è la password del Wi-Fi?",
+      "translation": {
+        "en": "What's the Wi-Fi password?",
+        "de": "Wie lautet das WLAN-Passwort?"
+      },
+      "tags": [
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-e-scritta-qui",
+      "italian": "È scritta qui.",
+      "translation": {
+        "en": "It's written here.",
+        "de": "Es steht hier."
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-c-e-l-ascensore",
+      "italian": "C'è l'ascensore?",
+      "translation": {
+        "en": "Is there a lift?",
+        "de": "Gibt es einen Aufzug?"
+      },
+      "tags": [
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-si-in-fondo-a-destra",
+      "italian": "Sì, in fondo a destra.",
+      "translation": {
+        "en": "Yes, at the end on the right.",
+        "de": "Ja, hinten rechts."
+      },
+      "tags": [
+        "staff",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-scusi-ho-un-problema-con-la-camera",
+      "italian": "Scusi, ho un problema con la camera.",
+      "translation": {
+        "en": "Excuse me, I have a problem with the room.",
+        "de": "Entschuldigung, ich habe ein Problem mit dem Zimmer."
+      },
+      "tags": [
+        "problems"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-l-aria-condizionata-non-funziona",
+      "italian": "L'aria condizionata non funziona.",
+      "translation": {
+        "en": "The air conditioning doesn't work.",
+        "de": "Die Klimaanlage funktioniert nicht."
+      },
+      "tags": [
+        "problems"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-non-c-e-acqua-calda",
+      "italian": "Non c'è acqua calda.",
+      "translation": {
+        "en": "There's no hot water.",
+        "de": "Es gibt kein warmes Wasser."
+      },
+      "tags": [
+        "problems"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-mando-subito-qualcuno",
+      "italian": "Mando subito qualcuno.",
+      "translation": {
+        "en": "I'll send someone right away.",
+        "de": "Ich schicke sofort jemanden."
+      },
+      "tags": [
+        "staff",
+        "problems"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-potrei-avere-un-altro-asciugamano",
+      "italian": "Potrei avere un altro asciugamano?",
+      "translation": {
+        "en": "Could I have another towel?",
+        "de": "Könnte ich noch ein Handtuch haben?"
+      },
+      "tags": [
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-certo",
+      "italian": "Certo.",
+      "translation": {
+        "en": "Of course.",
+        "de": "Natürlich."
+      },
+      "tags": [
+        "staff"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-posso-lasciare-i-bagagli-qui",
+      "italian": "Posso lasciare i bagagli qui?",
+      "translation": {
+        "en": "Can I leave my luggage here?",
+        "de": "Kann ich mein Gepäck hier lassen?"
+      },
+      "tags": [
+        "questions",
+        "luggage"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-si-li-mettiamo-nel-deposito-bagagli",
+      "italian": "Sì, li mettiamo nel deposito bagagli.",
+      "translation": {
+        "en": "Yes, we'll put it in the luggage room.",
+        "de": "Ja, wir bringen es in die Gepäckaufbewahrung."
+      },
+      "tags": [
+        "staff",
+        "luggage"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-mi-puo-chiamare-un-taxi-per-favore",
+      "italian": "Mi può chiamare un taxi, per favore?",
+      "translation": {
+        "en": "Could you call me a taxi, please?",
+        "de": "Können Sie mir bitte ein Taxi rufen?"
+      },
+      "tags": [
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-il-taxi-arriva-tra-dieci-minuti",
+      "italian": "Il taxi arriva tra dieci minuti.",
+      "translation": {
+        "en": "The taxi will be here in ten minutes.",
+        "de": "Das Taxi kommt in zehn Minuten."
+      },
+      "tags": [
+        "staff",
+        "times",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-a-che-ora-e-il-check-out",
+      "italian": "A che ora è il check-out?",
+      "translation": {
+        "en": "What time is check-out?",
+        "de": "Wann ist der Check-out?"
+      },
+      "tags": [
+        "check-out",
+        "questions",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-entro-le-undici",
+      "italian": "Entro le undici.",
+      "translation": {
+        "en": "By eleven.",
+        "de": "Bis elf Uhr."
+      },
+      "tags": [
+        "staff",
+        "check-out",
+        "times"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-vorrei-fare-il-check-out",
+      "italian": "Vorrei fare il check-out.",
+      "translation": {
+        "en": "I'd like to check out.",
+        "de": "Ich möchte auschecken."
+      },
+      "tags": [
+        "check-out"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-c-e-anche-la-tassa-di-soggiorno",
+      "italian": "C'è anche la tassa di soggiorno.",
+      "translation": {
+        "en": "There's also the city tax.",
+        "de": "Dazu kommt noch die Übernachtungssteuer."
+      },
+      "tags": [
+        "staff",
+        "check-out",
+        "paying"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-quanto-e-la-tassa-di-soggiorno",
+      "italian": "Quanto è la tassa di soggiorno?",
+      "translation": {
+        "en": "How much is the city tax?",
+        "de": "Wie hoch ist die Übernachtungssteuer?"
+      },
+      "tags": [
+        "check-out",
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-tre-euro-a-notte-a-persona",
+      "italian": "Tre euro a notte a persona.",
+      "translation": {
+        "en": "Three euros per night per person.",
+        "de": "Drei Euro pro Nacht und Person."
+      },
+      "tags": [
+        "staff",
+        "paying",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-si-puo-pagare-con-la-carta",
+      "italian": "Si può pagare con la carta?",
+      "translation": {
+        "en": "Can I pay by card?",
+        "de": "Kann man mit Karte zahlen?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-posso-avere-la-ricevuta-per-favore",
+      "italian": "Posso avere la ricevuta, per favore?",
+      "translation": {
+        "en": "Can I have a receipt, please?",
+        "de": "Kann ich bitte eine Quittung haben?"
+      },
+      "tags": [
+        "paying",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-buon-viaggio",
+      "italian": "Buon viaggio!",
+      "translation": {
+        "en": "Have a good trip!",
+        "de": "Gute Reise!"
+      },
+      "tags": [
+        "staff",
+        "greetings"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "hotel-arrivederci",
+      "italian": "Arrivederci!",
+      "translation": {
+        "en": "Goodbye!",
+        "de": "Auf Wiedersehen!"
+      },
+      "tags": [
+        "greetings"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-buonasera"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-buonasera"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-ho-una-prenotazione-a-nome-rossi"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-per-quante-notti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-per-tre-notti"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-posso-vedere-il-passaporto-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-ecco-il-passaporto"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-la-sua-camera-e-la-numero-ventidue"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-ecco-la-chiave"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-a-che-ora-e-la-colazione"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-dalle-sette-alle-dieci"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-qual-e-la-password-del-wi-fi"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-e-scritta-qui"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-c-e-l-ascensore"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-si-in-fondo-a-destra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-scusi-ho-un-problema-con-la-camera"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-l-aria-condizionata-non-funziona"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-non-c-e-acqua-calda"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-mando-subito-qualcuno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-potrei-avere-un-altro-asciugamano"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-certo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-posso-lasciare-i-bagagli-qui"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-si-li-mettiamo-nel-deposito-bagagli"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-mi-puo-chiamare-un-taxi-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-certo"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-il-taxi-arriva-tra-dieci-minuti"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-grazie"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-a-che-ora-e-il-check-out"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-entro-le-undici"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-vorrei-fare-il-check-out"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-c-e-anche-la-tassa-di-soggiorno"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-quanto-e-la-tassa-di-soggiorno"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-tre-euro-a-notte-a-persona"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-si-puo-pagare-con-la-carta"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-certo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-posso-avere-la-ricevuta-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-certo"
+        },
+        {
+          "speaker": {
+            "en": "Receptionist",
+            "de": "Rezeption"
+          },
+          "isLearner": false,
+          "phraseId": "hotel-buon-viaggio"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-grazie"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "hotel-arrivederci"
+        }
+      ]
+    }
+  ]
+}

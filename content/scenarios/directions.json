@@ -1,0 +1,816 @@
+{
+  "$schema": "../schema.json",
+  "id": "directions",
+  "order": 5,
+  "level": "A1",
+  "icon": "🧭",
+  "title": {
+    "en": "Asking the way",
+    "de": "Nach dem Weg fragen"
+  },
+  "phrases": [
+    {
+      "id": "directions-scusi-dov-e-la-stazione",
+      "italian": "Scusi, dov'è la stazione?",
+      "translation": {
+        "en": "Excuse me, where is the station?",
+        "de": "Entschuldigung, wo ist der Bahnhof?"
+      },
+      "tags": [
+        "asking",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-sempre-dritto",
+      "italian": "Sempre dritto.",
+      "translation": {
+        "en": "Straight ahead.",
+        "de": "Immer geradeaus."
+      },
+      "tags": [
+        "answers",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-poi-la-seconda-a-sinistra",
+      "italian": "Poi la seconda a sinistra.",
+      "translation": {
+        "en": "Then the second on the left.",
+        "de": "Dann die zweite links."
+      },
+      "tags": [
+        "answers",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-la-prima-a-destra",
+      "italian": "La prima a destra.",
+      "translation": {
+        "en": "The first on the right.",
+        "de": "Die erste rechts."
+      },
+      "tags": [
+        "answers",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-grazie-mille",
+      "italian": "Grazie mille!",
+      "translation": {
+        "en": "Thanks a lot!",
+        "de": "Vielen Dank!"
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-prego",
+      "italian": "Prego.",
+      "translation": {
+        "en": "You're welcome.",
+        "de": "Gern geschehen."
+      },
+      "tags": [
+        "politeness"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-e-lontano",
+      "italian": "È lontano?",
+      "translation": {
+        "en": "Is it far?",
+        "de": "Ist es weit?"
+      },
+      "tags": [
+        "asking",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-no-e-vicino",
+      "italian": "No, è vicino.",
+      "translation": {
+        "en": "No, it's close.",
+        "de": "Nein, es ist in der Nähe."
+      },
+      "tags": [
+        "answers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-ci-si-arriva-a-piedi",
+      "italian": "Ci si arriva a piedi?",
+      "translation": {
+        "en": "Can you get there on foot?",
+        "de": "Kann man zu Fuß hingehen?"
+      },
+      "tags": [
+        "asking",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-si-sono-dieci-minuti-a-piedi",
+      "italian": "Sì, sono dieci minuti a piedi.",
+      "translation": {
+        "en": "Yes, it's ten minutes on foot.",
+        "de": "Ja, es sind zehn Minuten zu Fuß."
+      },
+      "tags": [
+        "answers",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-c-e-una-farmacia-qui-vicino",
+      "italian": "C'è una farmacia qui vicino?",
+      "translation": {
+        "en": "Is there a pharmacy near here?",
+        "de": "Gibt es hier in der Nähe eine Apotheke?"
+      },
+      "tags": [
+        "asking",
+        "questions",
+        "places"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-si-in-piazza-dopo-la-chiesa",
+      "italian": "Sì, in piazza, dopo la chiesa.",
+      "translation": {
+        "en": "Yes, in the square, after the church.",
+        "de": "Ja, auf dem Platz, nach der Kirche."
+      },
+      "tags": [
+        "answers",
+        "places"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-dov-e-un-bancomat",
+      "italian": "Dov'è un bancomat?",
+      "translation": {
+        "en": "Where is a cash machine?",
+        "de": "Wo ist ein Geldautomat?"
+      },
+      "tags": [
+        "asking",
+        "questions",
+        "places"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-dopo-il-semaforo-a-destra",
+      "italian": "Dopo il semaforo, a destra.",
+      "translation": {
+        "en": "After the traffic lights, on the right.",
+        "de": "Nach der Ampel rechts."
+      },
+      "tags": [
+        "answers",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-dove-sono-i-bagni-pubblici",
+      "italian": "Dove sono i bagni pubblici?",
+      "translation": {
+        "en": "Where are the public toilets?",
+        "de": "Wo sind die öffentlichen Toiletten?"
+      },
+      "tags": [
+        "asking",
+        "questions",
+        "places"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-accanto-al-museo",
+      "italian": "Accanto al museo.",
+      "translation": {
+        "en": "Next to the museum.",
+        "de": "Neben dem Museum."
+      },
+      "tags": [
+        "answers",
+        "places"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-non-trovo-l-albergo",
+      "italian": "Non trovo l'albergo.",
+      "translation": {
+        "en": "I can't find the hotel.",
+        "de": "Ich finde das Hotel nicht."
+      },
+      "tags": [
+        "asking"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-puo-mostrarmi-sulla-mappa",
+      "italian": "Può mostrarmi sulla mappa?",
+      "translation": {
+        "en": "Can you show me on the map?",
+        "de": "Können Sie es mir auf der Karte zeigen?"
+      },
+      "tags": [
+        "asking",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-siamo-qui",
+      "italian": "Siamo qui.",
+      "translation": {
+        "en": "We're here.",
+        "de": "Wir sind hier."
+      },
+      "tags": [
+        "answers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-l-albergo-e-li-dall-altra-parte-della-strada",
+      "italian": "L'albergo è lì, dall'altra parte della strada.",
+      "translation": {
+        "en": "The hotel is over there, across the road.",
+        "de": "Das Hotel ist dort, auf der anderen Straßenseite."
+      },
+      "tags": [
+        "answers",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-parla-inglese",
+      "italian": "Parla inglese?",
+      "translation": {
+        "en": "Do you speak English?",
+        "de": "Sprechen Sie Englisch?"
+      },
+      "tags": [
+        "understanding",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-un-po",
+      "italian": "Un po'.",
+      "translation": {
+        "en": "A little.",
+        "de": "Ein bisschen."
+      },
+      "tags": [
+        "answers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-non-ho-capito",
+      "italian": "Non ho capito.",
+      "translation": {
+        "en": "I didn't understand.",
+        "de": "Das habe ich nicht verstanden."
+      },
+      "tags": [
+        "understanding"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-piu-piano-per-favore",
+      "italian": "Più piano, per favore.",
+      "translation": {
+        "en": "More slowly, please.",
+        "de": "Langsamer, bitte."
+      },
+      "tags": [
+        "understanding"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-puo-ripetere-per-favore",
+      "italian": "Può ripetere, per favore?",
+      "translation": {
+        "en": "Could you repeat that, please?",
+        "de": "Können Sie das bitte wiederholen?"
+      },
+      "tags": [
+        "understanding",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-quale-autobus-va-in-centro",
+      "italian": "Quale autobus va in centro?",
+      "translation": {
+        "en": "Which bus goes to the centre?",
+        "de": "Welcher Bus fährt ins Zentrum?"
+      },
+      "tags": [
+        "buses",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-il-numero-sessantaquattro",
+      "italian": "Il numero sessantaquattro.",
+      "translation": {
+        "en": "Number sixty-four.",
+        "de": "Die Nummer vierundsechzig."
+      },
+      "tags": [
+        "answers",
+        "buses",
+        "numbers"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-dov-e-la-fermata",
+      "italian": "Dov'è la fermata?",
+      "translation": {
+        "en": "Where is the stop?",
+        "de": "Wo ist die Haltestelle?"
+      },
+      "tags": [
+        "buses",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-all-angolo",
+      "italian": "All'angolo.",
+      "translation": {
+        "en": "On the corner.",
+        "de": "An der Ecke."
+      },
+      "tags": [
+        "answers",
+        "directions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-dove-si-comprano-i-biglietti",
+      "italian": "Dove si comprano i biglietti?",
+      "translation": {
+        "en": "Where do you buy tickets?",
+        "de": "Wo kauft man die Fahrkarten?"
+      },
+      "tags": [
+        "buses",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-dal-tabaccaio",
+      "italian": "Dal tabaccaio.",
+      "translation": {
+        "en": "At the tobacconist's.",
+        "de": "Im Tabakladen."
+      },
+      "tags": [
+        "answers",
+        "buses",
+        "places"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-si-possono-comprare-sull-autobus",
+      "italian": "Si possono comprare sull'autobus?",
+      "translation": {
+        "en": "Can you buy them on the bus?",
+        "de": "Kann man sie im Bus kaufen?"
+      },
+      "tags": [
+        "buses",
+        "questions"
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "directions-di-solito-no",
+      "italian": "Di solito no.",
+      "translation": {
+        "en": "Usually not.",
+        "de": "Normalerweise nicht."
+      },
+      "tags": [
+        "answers"
+      ],
+      "reviewed": false
+    }
+  ],
+  "dialogues": [
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-scusi-dov-e-la-stazione"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-sempre-dritto"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-poi-la-seconda-a-sinistra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-grazie-mille"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-prego"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-e-lontano"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-no-e-vicino"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-ci-si-arriva-a-piedi"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-si-sono-dieci-minuti-a-piedi"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-grazie-mille"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-c-e-una-farmacia-qui-vicino"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-si-in-piazza-dopo-la-chiesa"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-dov-e-un-bancomat"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-dopo-il-semaforo-a-destra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-dove-sono-i-bagni-pubblici"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-la-prima-a-destra"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-accanto-al-museo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-grazie-mille"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-non-trovo-l-albergo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-puo-mostrarmi-sulla-mappa"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-siamo-qui"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-l-albergo-e-li-dall-altra-parte-della-strada"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-grazie-mille"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-prego"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-parla-inglese"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-un-po"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-sempre-dritto"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-poi-la-seconda-a-sinistra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-non-ho-capito"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-puo-ripetere-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-piu-piano-per-favore"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-sempre-dritto"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-poi-la-seconda-a-sinistra"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-grazie-mille"
+        }
+      ]
+    },
+    {
+      "lines": [
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-quale-autobus-va-in-centro"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-il-numero-sessantaquattro"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-dov-e-la-fermata"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-all-angolo"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-dove-si-comprano-i-biglietti"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-dal-tabaccaio"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-si-possono-comprare-sull-autobus"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-di-solito-no"
+        },
+        {
+          "speaker": {
+            "en": "You",
+            "de": "Du"
+          },
+          "isLearner": true,
+          "phraseId": "directions-grazie-mille"
+        },
+        {
+          "speaker": {
+            "en": "Passer-by",
+            "de": "Passant"
+          },
+          "isLearner": false,
+          "phraseId": "directions-prego"
+        }
+      ]
+    }
+  ]
+}
